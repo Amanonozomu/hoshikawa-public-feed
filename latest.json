@@ -1,35 +1,63 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-11-29T07:50:01.7448609+09:00",
+    "collected_at_jst":  "2026-11-29T15:50:01.7473596+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-11-29T07:50:02.0678932+09:00",
+                         "checked_at_jst":  "2026-11-29T15:50:02.0677607+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-11-29T07:50:02.7744143+09:00",
+                         "checked_at_jst":  "2026-11-29T15:50:02.8441405+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-11-29T07:50:03.1862246+09:00",
+                         "checked_at_jst":  "2026-11-29T15:50:03.2434237+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-
+                                    "2126919184823328806"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2126919184823328806",
+                                 "url":  "https://x.com/nijisanji_app/status/2126919184823328806",
+                                 "text":  "【「ニコニコ7周年特番」は本日20時から🌈】 にじさんじオフィシャルニコニコチャンネル開設7周年記念特番 私利私欲企画を掴み取れ！チーム対抗なないろバトル！ 🔽出演者 MC： #剣持刀也 出演： #える #卯月コウ #天宮こころ #シェリン・バーガンディ #先斗寧 #佐伯イッテツ #七瀬すず菜 #皇れお Show more",
+                                 "published_at_jst":  "2026-11-29T15:00:24.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-11-29T15:50:01.7473596+09:00"
+                             },
+                             {
+                                 "id":  "2126873820208476561",
+                                 "url":  "https://x.com/nijisanji_app/status/2126873820208476561",
+                                 "text":  "【🎂誕生日グッズ＆ボイス販売決定！】 赤城ウェン( @akagi_wen )の誕生日を記念した『誕生日グッズ＆ボイス2026』 ＜ 12/6(日)18:00 ＞から、にじさんじオフィシャルストア にて販売決定！ shop.nijisanji.jp #にじストア",
+                                 "published_at_jst":  "2026-11-29T12:00:08.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-11-29T15:50:01.7473596+09:00"
+                             },
+                             {
+                                 "id":  "2126866283035853210",
+                                 "url":  "https://x.com/nijisanji_app/status/2126866283035853210",
+                                 "text":  "【 #FAC2RS 各クリエイターご紹介✨】 リュール・ファクトゥール担当：小路さこ ロビュスト・ファクトゥール担当：小路さこ ・Key Visual Illustration：小路さこ ・Design＆Logo：かねこあみ ・Movie：Shuuya ・Movie Assistant：Tranquillo 『TO YOU』 ・作詞/作曲/編曲：corin. ・Vocal Direction Show more",
+                                 "published_at_jst":  "2026-11-29T11:30:11.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-11-29T15:50:01.7473596+09:00"
+                             },
+                             {
+                                 "id":  "2126837773328138445",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2126837773328138445",
+                                 "text":  "おはにょーん₍ˆ‐ ̫‐ˆ₎🪄ﾟ",
+                                 "published_at_jst":  "2026-11-29T09:36:54.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-11-29T15:50:01.7473596+09:00"
+                             },
                              {
                                  "id":  "2126692620986667116",
                                  "url":  "https://x.com/nijisanji_app/status/2126692620986667116",
@@ -162,41 +190,6 @@
                                  "text":  "✉ ━・━・━・━・━・━ 📮 #にじさんじ から 2名がライバーデビュー！ 📮 ━・━・━・━・━・━ ✉ 双子の兄弟によるVTuberユニット FAC2RS(ファクトゥールズ)が、特別な気持ちを届けます。 ▼詳細 prtimes.jp/main/html/rd/p… #にじさんじデビュー",
                                  "published_at_jst":  "2026-11-27T18:00:02.0000000+09:00",
                                  "first_seen_at_jst":  "2026-11-27T23:50:01.7123070+09:00"
-                             },
-                             {
-                                 "id":  "2126180773543952693",
-                                 "url":  "https://x.com/Hoshikawa_sub/status/2126180773543952693",
-                                 "text":  "おはお〜〜👊🏻 10万回再生てんきゅう(⸝⸝◜ᯅ◝⸝⸝) 【MV】Cheeky Wink／星川サラ youtu.be/47q3ZGbX2hU?si…",
-                                 "published_at_jst":  "2026-11-27T14:06:13.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-27T15:50:01.7041994+09:00"
-                             },
-                             {
-                                 "id":  "2126164262167187618",
-                                 "url":  "https://x.com/nijisanji_app/status/2126164262167187618",
-                                 "text":  "『完全爆弾解除マニュアル』で絆を試せ！ 爆弾を解除し電流回避！！…のはずが まさかの事態で信頼関係が崩壊寸前！？ #ロクフリにじさんじ \u003c\u003c 本日11/27(金)19時 \u003e\u003eプレミア公開！ youtu.be/aHoVIhoi6eQ",
-                                 "published_at_jst":  "2026-11-27T13:00:36.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-27T15:50:01.7041994+09:00"
-                             },
-                             {
-                                 "id":  "2126156604387254523",
-                                 "url":  "https://x.com/nijisanji_app/status/2126156604387254523",
-                                 "text":  "【 #にじさんじバディボイス 販売中！】 #にじストア にて販売中の「バディボイス」 販売期間は＜ 11/30(月)23:59 ＞まで！ 販売ページはこちら▼ shop.nijisanji.jp/DIG_TAG_197 キービジュアルライバーのあらすじをご紹介！ Show more",
-                                 "published_at_jst":  "2026-11-27T12:30:11.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-27T15:50:01.7041994+09:00"
-                             },
-                             {
-                                 "id":  "2126150125773033653",
-                                 "url":  "https://x.com/nijisanji_app/status/2126150125773033653",
-                                 "text":  "🌈7️⃣ #にじなな 抽選販売受付開始！ 2026年12月26日(土)発売の 「NIJISANJI 7 Colors Card Game」 ブースターパック第1弾＆スターターデッキ4種の抽選販売を、にじさんじオフィシャルストアにて実施！ ▼応募期間 11月27日(金)12:00 ～ 11月29日(日)23:59 Show more",
-                                 "published_at_jst":  "2026-11-27T12:04:26.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-27T15:50:01.7041994+09:00"
-                             },
-                             {
-                                 "id":  "2126149185846247429",
-                                 "url":  "https://x.com/nijisanji_app/status/2126149185846247429",
-                                 "text":  "【🎂誕生日グッズ＆ボイス販売決定！】 ペトラ グリン( @Petra_Gurin )の誕生日を記念した『誕生日グッズ＆ボイス2026』 ＜ 12/4(金)12:00 ＞から、にじさんじオフィシャルストア にて販売決定！ shop.nijisanji.jp #にじストア #NIJISANJI_EN",
-                                 "published_at_jst":  "2026-11-27T12:00:42.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-27T15:50:01.7041994+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
