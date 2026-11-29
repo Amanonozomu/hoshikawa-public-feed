@@ -1,35 +1,33 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-11-29T23:50:01.7934471+09:00",
+    "collected_at_jst":  "2026-11-30T07:50:01.7775966+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-11-29T23:50:02.0982694+09:00",
+                         "checked_at_jst":  "2026-11-30T07:50:02.0410923+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-11-29T23:50:02.9576806+09:00",
+                         "checked_at_jst":  "2026-11-30T07:50:02.7367993+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-11-29T23:50:03.4131590+09:00",
+                         "checked_at_jst":  "2026-11-30T07:50:03.1500805+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2127024768327250191",
-                                    "2127025089044738303",
-                                    "2127029776754110906"
+
                                 ],
     "recent_posts_48h":  [
                              {
