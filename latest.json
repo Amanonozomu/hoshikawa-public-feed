@@ -1,35 +1,33 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-11-30T23:50:01.7720081+09:00",
+    "collected_at_jst":  "2026-12-01T07:50:01.7262012+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-11-30T23:50:02.0949146+09:00",
+                         "checked_at_jst":  "2026-12-01T07:50:02.0684141+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-11-30T23:50:02.9386538+09:00",
+                         "checked_at_jst":  "2026-12-01T07:50:02.7998824+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-11-30T23:50:03.4326478+09:00",
+                         "checked_at_jst":  "2026-12-01T07:50:03.2189268+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2127371882999771596",
-                                    "2127375878430859698",
-                                    "2127391008359092729"
+
                                 ],
     "recent_posts_48h":  [
                              {
@@ -59,6 +57,13 @@
                                  "text":  "【 #ぷちさんじ 】最新話を公開📺 ツッコミどころ満載の竜胆尊の幼少期エピソードをフォローする剣持刀也【漫画】 @rei_Toya_rei @RindouMikoto ▼YouTubeはコチラ",
                                  "published_at_jst":  "2026-11-30T19:45:09.0000000+09:00",
                                  "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
+                             },
+                             {
+                                 "id":  "2127344426783801811",
+                                 "url":  "https://x.com/nijisanji_app/status/2127344426783801811",
+                                 "text":  "次回の「超!VOLTACTION」情報！ 詳細は引用元をチェック！👀 #超ヴォルタ",
+                                 "published_at_jst":  "2026-11-30T19:10:10.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-01T07:50:01.7262012+09:00"
                              },
                              {
                                  "id":  "2127344346039202068",
@@ -192,13 +197,6 @@
                                  "text":  "おはにょーん₍ˆ‐ ̫‐ˆ₎🪄ﾟ",
                                  "published_at_jst":  "2026-11-29T09:36:54.0000000+09:00",
                                  "first_seen_at_jst":  "2026-11-29T15:50:01.7473596+09:00"
-                             },
-                             {
-                                 "id":  "2126692620986667116",
-                                 "url":  "https://x.com/nijisanji_app/status/2126692620986667116",
-                                 "text":  "🎤 #FAC2RS オリジナル楽曲 🎤 『TO YOU』デジタルリリース！ 📮 ━・━・━・━・━・━・━ ✉ 🎶配信サイトはこちら！ nijisanjirecords.lnk.to/to_you 🎶MVも公開中！ youtu.be/rllVSxmXwSA #にじさんじデビュー #ファクトゥールズ",
-                                 "published_at_jst":  "2026-11-29T00:00:07.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-29T07:50:01.7448609+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
