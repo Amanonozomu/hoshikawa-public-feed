@@ -1,35 +1,77 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-02T15:50:01.8624072+09:00",
+    "collected_at_jst":  "2026-12-02T23:50:01.8518231+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-02T15:50:02.2484027+09:00",
+                         "checked_at_jst":  "2026-12-02T23:50:02.2666667+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-02T15:50:02.9899195+09:00",
+                         "checked_at_jst":  "2026-12-02T23:50:03.1025761+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-02T15:50:03.5199673+09:00",
+                         "checked_at_jst":  "2026-12-02T23:50:03.5886747+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2128006366329806881"
+                                    "2128122835973644738"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2128122835973644738",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2128122835973644738",
+                                 "text":  "好き、です。 お祝いしてきた！さくなちゃお誕生日おめでとう！！！！！ 【逆凸】陰キャ、友達を作る。告知あり。 #結城さくな生誕祭2026",
+                                 "published_at_jst":  "2026-12-02T22:43:17.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
+                             },
+                             {
+                                 "id":  "2128084318333579448",
+                                 "url":  "https://x.com/nijisanji_app/status/2128084318333579448",
+                                 "text":  "🌈7️⃣ #にじなな ショート動画公開！ 2026年12月26日(土)発売！ #NIJISANJI7ColorsCardGame ブースターパック COLORS IGNITION 虹の幕開け 「剣持刀也」のカードをご紹介！ ぜひ動画をチェックしてください！ ▼動画はこちら youtube.com/shorts/zvr8kc2… #PR",
+                                 "published_at_jst":  "2026-12-02T20:10:14.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
+                             },
+                             {
+                                 "id":  "2128083034322911276",
+                                 "url":  "https://x.com/nijisanji_app/status/2128083034322911276",
+                                 "text":  "🌈7️⃣ #にじなな ショート動画公開！ 2026年12月26日(土)発売！ #NIJISANJI7ColorsCardGame ブースターパック COLORS IGNITION 虹の幕開け 「リゼ・ヘルエスタ」のカードをご紹介！ ぜひ動画をチェックしてください！ ▼動画はこちら youtube.com/shorts/t-VRpe4… #PR",
+                                 "published_at_jst":  "2026-12-02T20:05:07.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
+                             },
+                             {
+                                 "id":  "2128081887226925366",
+                                 "url":  "https://x.com/nijisanji_app/status/2128081887226925366",
+                                 "text":  "カードを揃えて“しれっと”アクション！！ バレずにまわりを出し抜くボドゲ『シレット』で遊ぶ！ 最後まで気づけないぼんやりさんになるのは誰だ！？ #ロクフリにじさんじ \u003c\u003c 12/4(金)19時 \u003e\u003eプレミア公開！ youtu.be/ruKNJE6FWtE",
+                                 "published_at_jst":  "2026-12-02T20:00:34.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
+                             },
+                             {
+                                 "id":  "2128070461154267160",
+                                 "url":  "https://x.com/nijisanji_app/status/2128070461154267160",
+                                 "text":  "／ 七次元生徒会！ファンクラブ更新！ 限定公開🔑 ＼ #七次元生徒会 ！( @seitokai_07 )のファンクラブにて、「【ファンクラブ投稿】血液検査の結果を見てみよう」が公開されました！ ▼ブログの閲覧はこちら nijisanji.jp/fanclubs/conte… #にじさんじファンクラブ",
+                                 "published_at_jst":  "2026-12-02T19:15:10.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
+                             },
+                             {
+                                 "id":  "2128060111193313736",
+                                 "url":  "https://x.com/Hoshikawa_sub/status/2128060111193313736",
+                                 "text":  "˃ 𖥦 ˂ﾁｷ",
+                                 "published_at_jst":  "2026-12-02T18:34:02.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
+                             },
                              {
                                  "id":  "2128006366329806881",
                                  "url":  "https://x.com/nijisanji_app/status/2128006366329806881",
@@ -141,69 +183,6 @@
                                  "text":  "おはよー！💛🩷🩵 12月のいいねちょーだいっ\u003e ̫ \u003c🎶 ソロライブも近づいてきててわくわくっ 2026年最後！楽しもうねー！！",
                                  "published_at_jst":  "2026-12-01T10:29:32.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-01T15:50:01.8916732+09:00"
-                             },
-                             {
-                                 "id":  "2127391008359092729",
-                                 "url":  "https://x.com/nijisanji_app/status/2127391008359092729",
-                                 "text":  "🎮『にじさんじQUADRA BATTLE』 開幕！⚡️ 🗓大会スケジュール 12月 5日(土)▶︎League of Legends 12月12日(土)▶︎VALORANT League of Legendsのチーム分けは明日12月1日(火)に発表！ どんなバトルが繰り広げられるのか、本番をお楽しみに！ 🚩チームリーダー 🟡イブラヒム( @honmono_ibrahim ) Show more",
-                                 "published_at_jst":  "2026-11-30T22:15:16.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
-                             },
-                             {
-                                 "id":  "2127375878430859698",
-                                 "url":  "https://x.com/nijisanji_app/status/2127375878430859698",
-                                 "text":  "【🎉一橋綾人 3Dお披露目配信は12/4(金)21:00🎉】 一橋綾人( @Aya10_1tsubashi )の3Dお披露目配信日時をお知らせ！ ≪12/4(金) 21:00～≫ 配信開始！！ 📚🗣待機所はこちら▽ youtube.com/live/cyfiRcD6y… お見逃しなく！ #一橋綾人3D #にじさんじ3Dお披露目",
-                                 "published_at_jst":  "2026-11-30T21:15:08.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
-                             },
-                             {
-                                 "id":  "2127371882999771596",
-                                 "url":  "https://x.com/nijisanji_app/status/2127371882999771596",
-                                 "text":  "【🎉 #えりぶり 3Dお披露目配信決定🎉】 12/4(金)21:00 一橋綾人( @Aya10_1tsubashi ) 12/11(金)21:00 五木左京( @Itsuki_Sakyo ) 上記2名の3Dお披露目リレー配信が決定いたしました！ 各YouTubeチャンネルにて2週連続で配信予定！お楽しみに！ #にじさんじ3Dお披露目",
-                                 "published_at_jst":  "2026-11-30T20:59:16.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
-                             },
-                             {
-                                 "id":  "2127353231189897374",
-                                 "url":  "https://x.com/nijisanji_app/status/2127353231189897374",
-                                 "text":  "【 #ぷちさんじ 】最新話を公開📺 ツッコミどころ満載の竜胆尊の幼少期エピソードをフォローする剣持刀也【漫画】 @rei_Toya_rei @RindouMikoto ▼YouTubeはコチラ",
-                                 "published_at_jst":  "2026-11-30T19:45:09.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
-                             },
-                             {
-                                 "id":  "2127344426783801811",
-                                 "url":  "https://x.com/nijisanji_app/status/2127344426783801811",
-                                 "text":  "次回の「超!VOLTACTION」情報！ 詳細は引用元をチェック！👀 #超ヴォルタ",
-                                 "published_at_jst":  "2026-11-30T19:10:10.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-01T07:50:01.7262012+09:00"
-                             },
-                             {
-                                 "id":  "2127344346039202068",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2127344346039202068",
-                                 "text":  "そしてなんとなんと❗️ 今回、Special Thanksとして東出さんにご協力いただいております！ 大好きな作家さんの1人である東出さんに、こうして携わっていただけたことが本当に本当に嬉しいです…！！🥲✨️ ライブ当日まで楽しみにしててねᐢ ̥_ ̫ _ ̥ᐢ♡",
-                                 "published_at_jst":  "2026-11-30T19:09:50.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
-                             },
-                             {
-                                 "id":  "2127343665509269907",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2127343665509269907",
-                                 "text":  "大事なお知らせ❣️❣️ ソロライブのめーっちゃ可愛い入場特典の情報だよっ！✨️ そして今回のライブ❗️ ゲスト発表の予定はありません❗️ 星川に会いに来てー！！！ദ്ദി＞ᴗ＜)",
-                                 "published_at_jst":  "2026-11-30T19:07:08.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
-                             },
-                             {
-                                 "id":  "2127311853575696401",
-                                 "url":  "https://x.com/nijisanji_app/status/2127311853575696401",
-                                 "text":  "🎮 #にじクアドラ 告知配信 まもなく開始⚡️ ついに本日11月30日(月)21:00より『にじさんじQUADRA BATTLE』告知配信スタート📣 待機所⏩ youtube.com/live/Rr0hoyqkh… 司会進行はyueさんとRecruitさん！ 大会ルール、出演者発表をお楽しみに✨",
-                                 "published_at_jst":  "2026-11-30T17:00:44.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
-                             },
-                             {
-                                 "id":  "2127311683970531715",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2127311683970531715",
-                                 "text":  "🌟今日19:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• 完全初見のFate/Grand Order！ きょうからああああああああああああああ！ 第2部2章！無間氷焔世紀ゲッテルデメルング⛄ youtube.com/live/KUVTTB_K5…",
-                                 "published_at_jst":  "2026-11-30T17:00:03.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-11-30T23:50:01.7720081+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
