@@ -1,36 +1,42 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-03T23:50:01.9265645+09:00",
+    "collected_at_jst":  "2026-12-04T07:50:01.8397918+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-03T23:50:02.3455775+09:00",
+                         "checked_at_jst":  "2026-12-04T07:50:02.1891679+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-03T23:50:03.1608169+09:00",
+                         "checked_at_jst":  "2026-12-04T07:50:03.0140286+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-03T23:50:03.6161905+09:00",
+                         "checked_at_jst":  "2026-12-04T07:50:03.4409017+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2128474760300630425",
-                                    "2128500322368885087"
+
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2128504647874994203",
+                                 "url":  "https://x.com/nijisanji_app/status/2128504647874994203",
+                                 "text":  "✵:･.｡ ❆ ｡.･:✵:･.｡ ❆ ｡.･:✵ 2026.12.04 18:00- Goods info coming soon… ✵:･.｡ ❆ ｡.･:✵:･.｡ ❆ ｡.･:✵",
+                                 "published_at_jst":  "2026-12-04T00:00:28.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T07:50:01.8397918+09:00"
+                             },
                              {
                                  "id":  "2128500322368885087",
                                  "url":  "https://x.com/Sara_Hoshikawa/status/2128500322368885087",
