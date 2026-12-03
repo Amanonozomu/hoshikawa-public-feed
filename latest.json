@@ -1,36 +1,92 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-03T15:50:01.7933338+09:00",
+    "collected_at_jst":  "2026-12-03T23:50:01.9265645+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-03T15:50:02.2039202+09:00",
+                         "checked_at_jst":  "2026-12-03T23:50:02.3455775+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-03T15:50:02.9635708+09:00",
+                         "checked_at_jst":  "2026-12-03T23:50:03.1608169+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-03T15:50:03.4277892+09:00",
+                         "checked_at_jst":  "2026-12-03T23:50:03.6161905+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2128338475653181629",
-                                    "2128368793152094368"
+                                    "2128474760300630425",
+                                    "2128500322368885087"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2128500322368885087",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2128500322368885087",
+                                 "text":  "コラボありがとうございました🌟🪼 ろあちゃん可愛かったなあꪔ̤̮ 仲良くなれたかなꪔ̤̮また遊びたいなꪔ̤̮ #ほしくらげ タグこれらしい👈( ･ᴗ･ 👈) 明日は歌みたもでるよーー！わーい！ おやすみ〜〜〜っ！！💭",
+                                 "published_at_jst":  "2026-12-03T23:43:17.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
+                             },
+                             {
+                                 "id":  "2128474760300630425",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2128474760300630425",
+                                 "text":  "コラボそろそろ始まる！！！🌟",
+                                 "published_at_jst":  "2026-12-03T22:01:42.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
+                             },
+                             {
+                                 "id":  "2128455017946567004",
+                                 "url":  "https://x.com/Hoshikawa_sub/status/2128455017946567004",
+                                 "text":  "ᯣ_ᯣﾁｷ youtube.com/shorts/K4Pfqkb…",
+                                 "published_at_jst":  "2026-12-03T20:43:15.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
+                             },
+                             {
+                                 "id":  "2128440392530132993",
+                                 "url":  "https://x.com/nijisanji_app/status/2128440392530132993",
+                                 "text":  "【 #ぷちさんじ 】最新話を公開📺 渾身のネタを一橋綾人に解説されちゃう蝸堂みかる【漫画】 @Kadou_Mikaru @Togawa_Nonoha @Aya10_1tsubashi ▼YouTubeはコチラ",
+                                 "published_at_jst":  "2026-12-03T19:45:08.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
+                             },
+                             {
+                                 "id":  "2128436662300713445",
+                                 "url":  "https://x.com/nijisanji_app/status/2128436662300713445",
+                                 "text":  "今週の「木7!ろふまお塾」公開！ 詳細は引用元をチェック！👀 #ろふまお塾",
+                                 "published_at_jst":  "2026-12-03T19:30:19.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
+                             },
+                             {
+                                 "id":  "2128429816638755009",
+                                 "url":  "https://x.com/nijisanji_app/status/2128429816638755009",
+                                 "text":  "【 #にじたうんかすたむ おめかしコーデ グッズ販売開始！】 にじさんじオフィシャルストアにて『にじたうんかすたむ おめかしコーデ』グッズの販売を開始！ 商品ページ▼ shop.nijisanji.jp/TAG_759",
+                                 "published_at_jst":  "2026-12-03T19:03:07.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
+                             },
+                             {
+                                 "id":  "2128429329617228042",
+                                 "url":  "https://x.com/nijisanji_app/status/2128429329617228042",
+                                 "text":  "【 #にじたうん 10ちょうめ 壁紙配布中🎶】 『にじたうん 10ちょうめ』の販売を記念して ゆがみん(にじさんじ)のLINE公式アカウントにて、壁紙を配布いたします！ 「にじたうん」とメッセージを送ってください✨ ※個人利用の範囲でお楽しみください。転載・再配布等はご遠慮ください。 Show more",
+                                 "published_at_jst":  "2026-12-03T19:01:11.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
+                             },
+                             {
+                                 "id":  "2128403468012626380",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2128403468012626380",
+                                 "text":  "今日はここ！初コラボ！ 告知もあるらしい〜〜〜🪼 責任は取れたら取ります( ᷇ᢦ ᷆ )👌🏻",
+                                 "published_at_jst":  "2026-12-03T17:18:25.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
+                             },
                              {
                                  "id":  "2128368793152094368",
                                  "url":  "https://x.com/nijisanji_app/status/2128368793152094368",
@@ -128,55 +184,6 @@
                                  "text":  "────── ˖ ⋆⊹ ᧔🎠᧓ ⊹⋆ ˖ ────── #フレン_ファセット 本日CD発売\u0026デジタルリリース開始✨ 本人・楽曲クリエイターコメント到着🎉 各種デジタルキャンペーンも開始！ ─────────────────── フレン・E・ルスタリオ 1st Mini Show more",
                                  "published_at_jst":  "2026-12-02T11:30:19.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-02T15:50:01.8624072+09:00"
-                             },
-                             {
-                                 "id":  "2127720688660426776",
-                                 "url":  "https://x.com/nijisanji_app/status/2127720688660426776",
-                                 "text":  "【 #FAC2RS Welcome Goods 再販について】 11/28(土)21:05より販売開始した『FAC2RS Welcome Goods』グッズについて、 ご好評につき、現在一部商品が完売しております。 完売中の商品は在庫追加を検討しておりますので、続報をお待ちくださいませ。 #にじストア",
-                                 "published_at_jst":  "2026-12-01T20:05:17.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-01T23:50:01.8164460+09:00"
-                             },
-                             {
-                                 "id":  "2127719568147968015",
-                                 "url":  "https://x.com/nijisanji_app/status/2127719568147968015",
-                                 "text":  "🎮 #にじクアドラ League of Legends部門 チーム発表⚡️ League of Legends🌳で戦う4チームはこちら！！ 🗓本戦：12月 5日(土)14:00〜 🎥にじさんじ公式YouTubeチャンネル 明日12月2日(水)からのチーム練習をお楽しみに！",
-                                 "published_at_jst":  "2026-12-01T20:00:50.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-01T23:50:01.8164460+09:00"
-                             },
-                             {
-                                 "id":  "2127716866022072431",
-                                 "url":  "https://x.com/nijisanji_app/status/2127716866022072431",
-                                 "text":  "まもなく「超!VOLTACTION」放送開始！ 詳細は引用元をチェック！👀 #超ヴォルタ",
-                                 "published_at_jst":  "2026-12-01T19:50:06.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-01T23:50:01.8164460+09:00"
-                             },
-                             {
-                                 "id":  "2127711853451317737",
-                                 "url":  "https://x.com/nijisanji_app/status/2127711853451317737",
-                                 "text":  "#PR #にじペスロ 🎉にじさんじ×ペスロ🎉 レイン・パターソン＆緋八マナが配信でご紹介した 「ぷるツヤベビーコラーゲンセット」はもうチェックしましたか？✨ 12/2(水)までのメガ割期間なら クーポンでお得にゲットできちゃいます！ 🎀ご購入はこちらから🎀 qoo10.jp/su/1477456457",
-                                 "published_at_jst":  "2026-12-01T19:30:11.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-01T23:50:01.8164460+09:00"
-                             },
-                             {
-                                 "id":  "2127704526409052257",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2127704526409052257",
-                                 "text":  "ぷぷぷ",
-                                 "published_at_jst":  "2026-12-01T19:01:04.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-01T23:50:01.8164460+09:00"
-                             },
-                             {
-                                 "id":  "2127695482269127057",
-                                 "url":  "https://x.com/Hoshikawa_sub/status/2127695482269127057",
-                                 "text":  "ᖛ ̫ ᖛ )ﾁｷ",
-                                 "published_at_jst":  "2026-12-01T18:25:08.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-01T23:50:01.8164460+09:00"
-                             },
-                             {
-                                 "id":  "2127684932806029372",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2127684932806029372",
-                                 "text":  "みて〜〜〜〜〜っ！！！！！ スタッフさんが色んな場所の写真撮ってきてくれた！可愛い嬉しいദ്ദി＞ᴗ＜)💛🩷 みんなも写真も見たいー！！！🥹 #星川サラ_2ndライブ #星川サラ_ステラノート",
-                                 "published_at_jst":  "2026-12-01T17:43:13.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-01T23:50:01.8164460+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
