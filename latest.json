@@ -1,39 +1,91 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-04T15:50:01.7543266+09:00",
+    "collected_at_jst":  "2026-12-04T23:50:01.9754046+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-04T15:50:02.1386842+09:00",
+                         "checked_at_jst":  "2026-12-04T23:50:02.3149785+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-04T15:50:02.8782427+09:00",
+                         "checked_at_jst":  "2026-12-04T23:50:03.0966487+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-04T15:50:03.3538537+09:00",
+                         "checked_at_jst":  "2026-12-04T23:50:03.5255715+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2128700999141568786",
-                                    "2128716719590105577",
-                                    "2128717206011969903",
-                                    "2128731186700914899",
-                                    "2128734927701364965"
+                                    "2128837559707226261"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2128837559707226261",
+                                 "url":  "https://x.com/nijisanji_app/status/2128837559707226261",
+                                 "text":  "【🎉五木左京 3Dお披露目配信は12/11(金)21:00🎉】 五木左京( @Itsuki_Sakyo )の3Dお披露目配信日時をお知らせ！ ≪12/11(金) 21:00～≫ 配信開始！！ 💼📊待機所はこちら▽ youtube.com/live/JEbBbsqis… お見逃しなく！ #五木左京3D #にじさんじ3Dお披露目",
+                                 "published_at_jst":  "2026-12-04T22:03:20.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T23:50:01.9754046+09:00"
+                             },
+                             {
+                                 "id":  "2128815376540762390",
+                                 "url":  "https://x.com/nijisanji_app/status/2128815376540762390",
+                                 "text":  "【 #にじたうんかすたむ おめかしコーデ グッズ再販について】 12/3(木)19:00より販売開始した『にじたうんかすたむ おめかしコーデ』グッズについて、 ご好評につき、現在一部商品が完売しております。 完売中の商品は在庫追加を検討しておりますので、続報をお待ちくださいませ。 #にじストア",
+                                 "published_at_jst":  "2026-12-04T20:35:11.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T23:50:01.9754046+09:00"
+                             },
+                             {
+                                 "id":  "2128814122372657379",
+                                 "url":  "https://x.com/nijisanji_app/status/2128814122372657379",
+                                 "text":  "【 #にじたうん 10ちょうめ 再販について】 12/3(木)19:00より販売開始した『にじたうん 10ちょうめ』グッズについて、 ご好評につきすべての商品が完売しております。 在庫追加を検討しておりますので、続報をお待ちくださいませ。 #にじストア",
+                                 "published_at_jst":  "2026-12-04T20:30:12.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T23:50:01.9754046+09:00"
+                             },
+                             {
+                                 "id":  "2128810968184672712",
+                                 "url":  "https://x.com/Hoshikawa_sub/status/2128810968184672712",
+                                 "text":  "お仕事おわったかえる！ 今日配信おやすみします！！！",
+                                 "published_at_jst":  "2026-12-04T20:17:40.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T23:50:01.9754046+09:00"
+                             },
+                             {
+                                 "id":  "2128810747606302844",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2128810747606302844",
+                                 "text":  "🩷short投稿したよ🩵 オリバー教授と〜〜〜！✨️ すーぱー☆あふぇくしょん踊ったよ🎶 念願の＼(＾ω＾＼Ξ／＾ω＾)／ウォウウォ！ウォウウォ！ウォウウォ­！ ＼(＾ω＾＼Ξ／＾ω＾)／イェイ！イェイ！ youtube.com/shorts/-jG9Vdy…",
+                                 "published_at_jst":  "2026-12-04T20:16:48.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T23:50:01.9754046+09:00"
+                             },
+                             {
+                                 "id":  "2128806618364285000",
+                                 "url":  "https://x.com/nijisanji_app/status/2128806618364285000",
+                                 "text":  "【🎉一橋綾人 3Dお披露目配信は本日21:00！】 いよいよ本日は、一橋綾人( @Aya10_1tsubashi )の3Dお披露目配信日！ ≪12/4(金) 21:00～≫ 配信開始！！ 📚🗣待機所はこちら▽ youtube.com/live/cyfiRcD6y… お見逃しなく！ #一橋綾人3D #にじさんじ3Dお披露目",
+                                 "published_at_jst":  "2026-12-04T20:00:23.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T23:50:01.9754046+09:00"
+                             },
+                             {
+                                 "id":  "2128800266124448195",
+                                 "url":  "https://x.com/nijisanji_app/status/2128800266124448195",
+                                 "text":  "自信満々の狂蘭 メロコだが…？ 結末が気になる人は動画をチェック！ youtu.be/ruKNJE6FWtE #ロクフリにじさんじ",
+                                 "published_at_jst":  "2026-12-04T19:35:09.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T23:50:01.9754046+09:00"
+                             },
+                             {
+                                 "id":  "2128762849359196360",
+                                 "url":  "https://x.com/Hoshikawa_sub/status/2128762849359196360",
+                                 "text":  "今人生で初めて焼きそばパン食べてる 麺とパンって合うんだね",
+                                 "published_at_jst":  "2026-12-04T17:06:28.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-04T23:50:01.9754046+09:00"
+                             },
                              {
                                  "id":  "2128734927701364965",
                                  "url":  "https://x.com/nijisanji_app/status/2128734927701364965",
@@ -159,48 +211,6 @@
                                  "text":  "／ #NIJISANJI_EN 全体曲「Our Way」がリリース間近！ ＼ 待望のNIJISANJI EN初の全体曲が12月5日(土)0時(JST)に配信開始✨ 翌日、12月6日(日)12時(JST)、プレミア公開予定のMV待機所もオープンしました！ MVは[音声トラック]より、日本語版と英語版両方お楽しみいただけます。 📺待機所はこちら： Show more",
                                  "published_at_jst":  "2026-12-03T12:05:13.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-03T15:50:01.7933338+09:00"
-                             },
-                             {
-                                 "id":  "2128122835973644738",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2128122835973644738",
-                                 "text":  "好き、です。 お祝いしてきた！さくなちゃお誕生日おめでとう！！！！！ 【逆凸】陰キャ、友達を作る。告知あり。 #結城さくな生誕祭2026",
-                                 "published_at_jst":  "2026-12-02T22:43:17.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
-                             },
-                             {
-                                 "id":  "2128084318333579448",
-                                 "url":  "https://x.com/nijisanji_app/status/2128084318333579448",
-                                 "text":  "🌈7️⃣ #にじなな ショート動画公開！ 2026年12月26日(土)発売！ #NIJISANJI7ColorsCardGame ブースターパック COLORS IGNITION 虹の幕開け 「剣持刀也」のカードをご紹介！ ぜひ動画をチェックしてください！ ▼動画はこちら youtube.com/shorts/zvr8kc2… #PR",
-                                 "published_at_jst":  "2026-12-02T20:10:14.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
-                             },
-                             {
-                                 "id":  "2128083034322911276",
-                                 "url":  "https://x.com/nijisanji_app/status/2128083034322911276",
-                                 "text":  "🌈7️⃣ #にじなな ショート動画公開！ 2026年12月26日(土)発売！ #NIJISANJI7ColorsCardGame ブースターパック COLORS IGNITION 虹の幕開け 「リゼ・ヘルエスタ」のカードをご紹介！ ぜひ動画をチェックしてください！ ▼動画はこちら youtube.com/shorts/t-VRpe4… #PR",
-                                 "published_at_jst":  "2026-12-02T20:05:07.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
-                             },
-                             {
-                                 "id":  "2128081887226925366",
-                                 "url":  "https://x.com/nijisanji_app/status/2128081887226925366",
-                                 "text":  "カードを揃えて“しれっと”アクション！！ バレずにまわりを出し抜くボドゲ『シレット』で遊ぶ！ 最後まで気づけないぼんやりさんになるのは誰だ！？ #ロクフリにじさんじ \u003c\u003c 12/4(金)19時 \u003e\u003eプレミア公開！ youtu.be/ruKNJE6FWtE",
-                                 "published_at_jst":  "2026-12-02T20:00:34.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
-                             },
-                             {
-                                 "id":  "2128070461154267160",
-                                 "url":  "https://x.com/nijisanji_app/status/2128070461154267160",
-                                 "text":  "／ 七次元生徒会！ファンクラブ更新！ 限定公開🔑 ＼ #七次元生徒会 ！( @seitokai_07 )のファンクラブにて、「【ファンクラブ投稿】血液検査の結果を見てみよう」が公開されました！ ▼ブログの閲覧はこちら nijisanji.jp/fanclubs/conte… #にじさんじファンクラブ",
-                                 "published_at_jst":  "2026-12-02T19:15:10.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
-                             },
-                             {
-                                 "id":  "2128060111193313736",
-                                 "url":  "https://x.com/Hoshikawa_sub/status/2128060111193313736",
-                                 "text":  "˃ 𖥦 ˂ﾁｷ",
-                                 "published_at_jst":  "2026-12-02T18:34:02.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-02T23:50:01.8518231+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
