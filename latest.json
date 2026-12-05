@@ -1,35 +1,89 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-05T07:50:01.8512260+09:00",
+    "collected_at_jst":  "2026-12-05T15:50:02.0958792+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-05T07:50:02.1984646+09:00",
+                         "checked_at_jst":  "2026-12-05T15:50:02.9783283+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-05T07:50:02.9830870+09:00",
+                         "checked_at_jst":  "2026-12-05T15:50:03.7604754+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-05T07:50:03.4083989+09:00",
+                         "checked_at_jst":  "2026-12-05T15:50:04.2769011+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-
+                                    "2129063588941975921",
+                                    "2129067042146042267",
+                                    "2129068308314112087",
+                                    "2129078994616381563",
+                                    "2129087374139547775",
+                                    "2129099516058251689"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2129099516058251689",
+                                 "url":  "https://x.com/nijisanji_app/status/2129099516058251689",
+                                 "text":  "🎮MATCH 1 START⚡️ #にじクアドラ 「League of Legends」 本配信 ▸▸TEAM KUZUHA VS TEAM LAUREN◂◂ 🎥 youtube.com/live/LYvKzvC2L… 裏試合 ▸▸TEAM IBRAHIM VS TEAM KANAE◂◂ 🎥各ライバーの配信をご視聴ください",
+                                 "published_at_jst":  "2026-12-05T15:24:16.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-05T15:50:02.0958792+09:00"
+                             },
+                             {
+                                 "id":  "2129087374139547775",
+                                 "url":  "https://x.com/nijisanji_app/status/2129087374139547775",
+                                 "text":  "🎮実況解説\u0026ゲスト紹介⚡️ #にじクアドラ 「League of Legends」 実況 ▷Jaeger 解説 ▶︎Recruit SPゲスト▷Day1 MATCH 1はこの後開始！ 🎥 youtube.com/live/LYvKzvC2L…",
+                                 "published_at_jst":  "2026-12-05T14:36:01.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-05T15:50:02.0958792+09:00"
+                             },
+                             {
+                                 "id":  "2129078994616381563",
+                                 "url":  "https://x.com/nijisanji_app/status/2129078994616381563",
+                                 "text":  "🎮配信開始⚡️ にじさんじQUADRA BATTLE 「League of Legends」 応援や感想は【 #にじクアドラ 】をつけてポストをお願いします！",
+                                 "published_at_jst":  "2026-12-05T14:02:43.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-05T15:50:02.0958792+09:00"
+                             },
+                             {
+                                 "id":  "2129068308314112087",
+                                 "url":  "https://x.com/nijisanji_app/status/2129068308314112087",
+                                 "text":  "【 #Happiness_Gifts ～ウィンターデート2026～ 樋口楓 ビジュアル＆ギフトセット紹介】 心ときめく『Happiness Gifts ～ウィンターデート2026～』グッズは 12/7(月)19:00よりにじストアにて販売開始！ 樋口楓セレクトのギフトセットは、 Show more",
+                                 "published_at_jst":  "2026-12-05T13:20:15.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-05T15:50:02.0958792+09:00"
+                             },
+                             {
+                                 "id":  "2129067042146042267",
+                                 "url":  "https://x.com/nijisanji_app/status/2129067042146042267",
+                                 "text":  "【 #Happiness_Gifts ～ウィンターデート2026～ 周央サンゴ ビジュアル＆ギフトセット紹介】 心ときめく『Happiness Gifts ～ウィンターデート2026～』グッズは 12/7(月)19:00よりにじストアにて販売開始！ 周央サンゴセレクトのギフトセットは、 Show more",
+                                 "published_at_jst":  "2026-12-05T13:15:13.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-05T15:50:02.0958792+09:00"
+                             },
+                             {
+                                 "id":  "2129063588941975921",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2129063588941975921",
+                                 "text":  "配信開始！",
+                                 "published_at_jst":  "2026-12-05T13:01:30.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-05T15:50:02.0958792+09:00"
+                             },
+                             {
+                                 "id":  "2129051362818486693",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2129051362818486693",
+                                 "text":  "🌟今日13:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• おはよーーー！！！ 完全初見！魔法少女ノ魔女裁判🎀 今日から4話、、いくぞ、、、🥲 youtube.com/live/cEFYz5JYD…",
+                                 "published_at_jst":  "2026-12-05T12:12:55.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-05T15:50:02.0958792+09:00"
+                             },
                              {
                                  "id":  "2128837559707226261",
                                  "url":  "https://x.com/nijisanji_app/status/2128837559707226261",
@@ -183,34 +237,6 @@
                                  "text":  "今日はここ！初コラボ！ 告知もあるらしい〜〜〜🪼 責任は取れたら取ります( ᷇ᢦ ᷆ )👌🏻",
                                  "published_at_jst":  "2026-12-03T17:18:25.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-03T23:50:01.9265645+09:00"
-                             },
-                             {
-                                 "id":  "2128368793152094368",
-                                 "url":  "https://x.com/nijisanji_app/status/2128368793152094368",
-                                 "text":  "＼ライバーたちがもふもふ姿に大変身！？🐾 #PR ／ HoYoverse新作『 #プチプラネット 』にじさんじ特別企画 🌈 #もふもふにじプラネット 🪐 地球からちょっと飛び出して、 もふっと、のんびり、星スローライフを楽しもう！ ゲームDLはこちら ▶️ hoyo.link/OT6qEoaqu Show more",
-                                 "published_at_jst":  "2026-12-03T15:00:38.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-03T15:50:01.7933338+09:00"
-                             },
-                             {
-                                 "id":  "2128338475653181629",
-                                 "url":  "https://x.com/nijisanji_app/status/2128338475653181629",
-                                 "text":  "【にじさんじ Christmas Wear 〜DD Sweater Style〜 再販決定！】 今年8月に #にじストア にて受注販売をしておりました『にじさんじ Christmas Wear 〜DD Sweater Style〜』の再販売が決定！ 明日12/4(金)19:00より再販売開始！ ▼再販売ページはこちら shop.nijisanji.jp/TAG_988 Show more",
-                                 "published_at_jst":  "2026-12-03T13:00:09.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-03T15:50:01.7933338+09:00"
-                             },
-                             {
-                                 "id":  "2128328404810572026",
-                                 "url":  "https://x.com/nijisanji_app/status/2128328404810572026",
-                                 "text":  "本日、19時より「木7!ろふまお塾」放送！ 詳細は引用元をチェック！👀 #ろふまお塾",
-                                 "published_at_jst":  "2026-12-03T12:20:08.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-03T15:50:01.7933338+09:00"
-                             },
-                             {
-                                 "id":  "2128324651546022114",
-                                 "url":  "https://x.com/nijisanji_app/status/2128324651546022114",
-                                 "text":  "／ #NIJISANJI_EN 全体曲「Our Way」がリリース間近！ ＼ 待望のNIJISANJI EN初の全体曲が12月5日(土)0時(JST)に配信開始✨ 翌日、12月6日(日)12時(JST)、プレミア公開予定のMV待機所もオープンしました！ MVは[音声トラック]より、日本語版と英語版両方お楽しみいただけます。 📺待機所はこちら： Show more",
-                                 "published_at_jst":  "2026-12-03T12:05:13.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-03T15:50:01.7933338+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
