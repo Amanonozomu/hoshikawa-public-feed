@@ -1,35 +1,74 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-09T07:50:02.0889673+09:00",
+    "collected_at_jst":  "2026-12-09T15:50:01.9824037+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-09T07:50:02.4962704+09:00",
+                         "checked_at_jst":  "2026-12-09T15:50:02.5796480+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-09T07:50:03.3304179+09:00",
+                         "checked_at_jst":  "2026-12-09T15:50:03.4014097+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-09T07:50:03.8360564+09:00",
+                         "checked_at_jst":  "2026-12-09T15:50:03.8401781+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-
+                                    "2130544725392511437",
+                                    "2130514034034385079",
+                                    "2130515296729600410",
+                                    "2130527970884510036",
+                                    "2130543041043992640"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2130544725392511437",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130544725392511437",
+                                 "text":  "おはよ〜〜\u003e ̫ \u003c♪♪ ディスプレイコンテスト優勝🎉 アニメイト名古屋店さん素敵な飾り付けありがとうございますദ്ദി＞ᴗ＜)🎀",
+                                 "published_at_jst":  "2026-12-09T15:07:00.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
+                             },
+                             {
+                                 "id":  "2130543041043992640",
+                                 "url":  "https://x.com/nijisanji_app/status/2130543041043992640",
+                                 "text":  "📣 #PR #にじパブジマップ応募 📣 PUBG MOBILE×にじさんじ コラボ企画として、ユーザーの皆さんが制作したクラグラマップを大募集✨ マップアイデアのみでの応募も大歓迎！ 応募方法や期間などの詳細は引用元をチェック！👀 #PUBGモバイル",
+                                 "published_at_jst":  "2026-12-09T15:00:19.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
+                             },
+                             {
+                                 "id":  "2130527970884510036",
+                                 "url":  "https://x.com/nijisanji_app/status/2130527970884510036",
+                                 "text":  "༻࿐ ✦ ✧ ✦ ࿐༺ #不破湊_ECLIPSE デジタルキャンペーン開始！🎉 ༻࿐ ✦ ✧ ✦ ࿐༺ 不破湊 New Single『ECLIPSE』の発売を記念したデジタルキャンペーンがスタート！ ✧『ECLIPSE』ダウンロードキャンペーン ✏️応募フォーム： forms.gle/3GAno4abNpqPQN… Show more",
+                                 "published_at_jst":  "2026-12-09T14:00:26.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
+                             },
+                             {
+                                 "id":  "2130515296729600410",
+                                 "url":  "https://x.com/nijisanji_app/status/2130515296729600410",
+                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 ライブビューイング上映劇場追加決定！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Show more",
+                                 "published_at_jst":  "2026-12-09T13:10:04.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
+                             },
+                             {
+                                 "id":  "2130514034034385079",
+                                 "url":  "https://x.com/nijisanji_app/status/2130514034034385079",
+                                 "text":  "【 #にじたうんかすたむ おめかしコーデ グッズ 在庫追加決定のお知らせ】 ご好評につき一部完売しておりました『にじたうんかすたむ おめかしコーデ』グッズにつきまして、 「スタンド」の在庫追加が決定しました。 ＜12/10(木)19:00＞より在庫追加を開始いたします。 ▼販売ページはこちら Show more",
+                                 "published_at_jst":  "2026-12-09T13:05:03.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
+                             },
                              {
                                  "id":  "2130327824871702568",
                                  "url":  "https://x.com/nijisanji_app/status/2130327824871702568",
@@ -162,34 +201,6 @@
                                  "text":  "✋( ° ͜ʖ ° ) youtube.com/post/UgkxsTSI2…",
                                  "published_at_jst":  "2026-12-07T15:51:32.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-07T23:50:03.2112621+09:00"
-                             },
-                             {
-                                 "id":  "2129780526966034637",
-                                 "url":  "https://x.com/nijisanji_app/status/2129780526966034637",
-                                 "text":  "【 #Happiness_Gifts ～ウィンターデート2026～ グッズ紹介③】 にじまるっと用の冬にぴったりなきぐるみが登場！ ラインナップは雪だるま、帽子＆マフラー、プレゼント、お星さまをご用意⛄ 商品ページ▼ shop.nijisanji.jp/TAG_1032 #にじまるっと",
-                                 "published_at_jst":  "2026-12-07T12:30:21.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-07T15:50:01.8579387+09:00"
-                             },
-                             {
-                                 "id":  "2129776735885697416",
-                                 "url":  "https://x.com/nijisanji_app/status/2129776735885697416",
-                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 チケット情報 ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Show more",
-                                 "published_at_jst":  "2026-12-07T12:15:17.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-07T15:50:01.8579387+09:00"
-                             },
-                             {
-                                 "id":  "2129774219378794579",
-                                 "url":  "https://x.com/nijisanji_app/status/2129774219378794579",
-                                 "text":  "≪≪≪≪≪≪≪≪≪≪ #にじさんじ学院24時 ライブビューイング情報🎫 ≫≫≫≫≫≫≫≫≫≫ Stagecrowd Ticket先行抽選が本日よりスタート！ 来場者限定特典も配布予定✨ 🔽受付期間 12月7日(月)12:00～12月13日(日)23:59 🔽お申し込み nijisanji.stagecrowd.live/nijigaku2627/",
-                                 "published_at_jst":  "2026-12-07T12:05:17.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-07T15:50:01.8579387+09:00"
-                             },
-                             {
-                                 "id":  "2129772933040263288",
-                                 "url":  "https://x.com/nijisanji_app/status/2129772933040263288",
-                                 "text":  "【🎂誕生日グッズ＆ボイス販売開始！】 本日より マリア マリオネット( @MariaMari0nette )の誕生日を記念した『誕生日グッズ＆ボイス2026』を販売開始いたしました！ 販売ページ▽ shop.nijisanji.jp/SSZS-84290.html ■販売期間 12/13(日)23:59まで #にじストア #NIJISANJI_EN",
-                                 "published_at_jst":  "2026-12-07T12:00:11.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-07T15:50:01.8579387+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
