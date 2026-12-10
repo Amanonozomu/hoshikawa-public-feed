@@ -1,35 +1,72 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-10T07:50:01.9486623+09:00",
+    "collected_at_jst":  "2026-12-10T15:50:02.0444047+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-10T07:50:02.5719660+09:00",
+                         "checked_at_jst":  "2026-12-10T15:50:02.5836832+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-10T07:50:03.3818633+09:00",
+                         "checked_at_jst":  "2026-12-10T15:50:03.5614393+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-10T07:50:03.8578435+09:00",
+                         "checked_at_jst":  "2026-12-10T15:50:03.9863769+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-
+                                    "2130879894334963807",
+                                    "2130875213978218968",
+                                    "2130905456738746857"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2130905456738746857",
+                                 "url":  "https://x.com/nijisanji_app/status/2130905456738746857",
+                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 × #にじさんじファンクラブ 開催記念キャンペーン！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ #にじきみ Show more",
+                                 "published_at_jst":  "2026-12-10T15:00:25.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T15:50:02.0444047+09:00"
+                             },
+                             {
+                                 "id":  "2130879894334963807",
+                                 "url":  "https://x.com/Hoshikawa_sub/status/2130879894334963807",
+                                 "text":  "おはよ〜〜ꪔ̤̮ 今年のdiscordのベスフレやまだったꪔ̤̮",
+                                 "published_at_jst":  "2026-12-10T13:18:51.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T15:50:02.0444047+09:00"
+                             },
+                             {
+                                 "id":  "2130875213978218968",
+                                 "url":  "https://x.com/nijisanji_app/status/2130875213978218968",
+                                 "text":  "【 #Happiness_Gifts ～ウィンターデート2026～ 在庫追加決定のお知らせ】 ご好評につき完売しておりました下記の一部商品につきまして、 12/11(金)18:30より在庫追加を行います。 ・アクリルスタンド(イブラヒム) ・アートボード(イブラヒム/風楽奏斗/ローレン・イロアス/綺沙良/小清水透) Show more",
+                                 "published_at_jst":  "2026-12-10T13:00:15.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T15:50:02.0444047+09:00"
+                             },
+                             {
+                                 "id":  "2130865557117587911",
+                                 "url":  "https://x.com/nijisanji_app/status/2130865557117587911",
+                                 "text":  "本日、19時より「木7!ろふまお塾」放送！ 詳細は引用元をチェック！👀 #ろふまお塾",
+                                 "published_at_jst":  "2026-12-10T12:21:53.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T15:50:02.0444047+09:00"
+                             },
+                             {
+                                 "id":  "2130860127498702954",
+                                 "url":  "https://x.com/nijisanji_app/status/2130860127498702954",
+                                 "text":  "🎬 ━ ℕ𝕠𝕨 𝕆𝕟 𝕊𝕥𝕒𝕘𝕖 ━ 🎬 #七次元生徒会_ミュージカル ファンクラブ先行抽選 開始🔔 🎶━━━━━━━━━━🎶 劇場版 七次元生徒会！ 〜ずっと一緒大作戦！〜 総合・個人ファンクラブ先行抽選が本日よりスタート✏️ 🎥受付期間 12月10日(木) 12:00〜12月17日(木) 23:59 🎥お申し込み Show more",
+                                 "published_at_jst":  "2026-12-10T12:00:18.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T15:50:02.0444047+09:00"
+                             },
                              {
                                  "id":  "2130633641973916042",
                                  "url":  "https://x.com/nijisanji_app/status/2130633641973916042",
@@ -176,34 +213,6 @@
                                  "text":  "ソロライブのグッズ情報きたあああああああああああああああああ❣️❣️ 可愛いをいーーっぱい詰め込んだよ！！ 前回から更に進化した星型ペンラも！🪄 どれも良すぎじゃない？？？( ࠫ⁃̀⩊⁃́ ࠫ )✧ 明日の18時から販売開始！🎀✨️",
                                  "published_at_jst":  "2026-12-08T17:18:30.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
-                             },
-                             {
-                                 "id":  "2130180657821434242",
-                                 "url":  "https://x.com/nijisanji_app/status/2130180657821434242",
-                                 "text":  "【にじさんじの「おかしなじかん」 生放送は本日20時から🍬】 本日20:00からは、 #にじかし 生放送❗️ 🔽ご視聴はこちら live.nicovideo.jp/watch/lv351782… 🔽出演者 MC： #鷹宮リオン ゲスト： #ジョー・力一 #竜胆尊",
-                                 "published_at_jst":  "2026-12-08T15:00:20.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T15:50:01.9411519+09:00"
-                             },
-                             {
-                                 "id":  "2130173298671829312",
-                                 "url":  "https://x.com/nijisanji_app/status/2130173298671829312",
-                                 "text":  "【ANYCOLOR MAGAZINE 記事公開！📰】 XSOLEILインタビュー 夢を叶える同志であり、家族のようでもある同期の“変わらない絆” magazine.anycolor.co.jp/articles/96943… #エニマガ のスクショ投稿時はURLの併記をお願いいたします📝 #XSOLEIL",
-                                 "published_at_jst":  "2026-12-08T14:31:05.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T15:50:01.9411519+09:00"
-                             },
-                             {
-                                 "id":  "2130173052919091596",
-                                 "url":  "https://x.com/nijisanji_app/status/2130173052919091596",
-                                 "text":  "【 #エニマガ カバーアート公開📸】 「ANYCOLOR MAGAZINE」12月の特集では、4周年を迎えたXSOLEILをフィーチャー。 カバーアートには、ドッピオ ドロップサイト、狂蘭 メロコ、ヴェール ヴァーミリオンが登場！ カバーアートはこちらから▼ magazine.anycolor.co.jp/1419887852/sha… #XSOLEIL",
-                                 "published_at_jst":  "2026-12-08T14:30:07.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T15:50:01.9411519+09:00"
-                             },
-                             {
-                                 "id":  "2130151663004774849",
-                                 "url":  "https://x.com/nijisanji_app/status/2130151663004774849",
-                                 "text":  "【第2巻本日発売🎉】 第1巻が異例のW重版出来となった、ましろ爻コミカライズ企画『 #ましろくん 』待望の第2巻が本日発売！ 背筋先生が『ましろくん』のために書き下ろした特別話など、今回も怖い話が盛りだくさん！ 本編ではある降霊術をきっかけに「ましろくん」の視聴者に異変が訪れ…？ Show more",
-                                 "published_at_jst":  "2026-12-08T13:05:07.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T15:50:01.9411519+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
