@@ -1,37 +1,84 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-10T15:50:02.0444047+09:00",
+    "collected_at_jst":  "2026-12-10T23:50:02.7948215+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-10T15:50:02.5836832+09:00",
+                         "checked_at_jst":  "2026-12-10T23:50:04.0104723+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-10T15:50:03.5614393+09:00",
+                         "checked_at_jst":  "2026-12-10T23:50:05.0803497+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-10T15:50:03.9863769+09:00",
+                         "checked_at_jst":  "2026-12-10T23:50:07.3643400+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2130879894334963807",
-                                    "2130875213978218968",
-                                    "2130905456738746857"
+
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2130982169724248230",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130982169724248230",
+                                 "text":  "配信開始！",
+                                 "published_at_jst":  "2026-12-10T20:05:15.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T23:50:02.7948215+09:00"
+                             },
+                             {
+                                 "id":  "2130977097728524710",
+                                 "url":  "https://x.com/nijisanji_app/status/2130977097728524710",
+                                 "text":  "【 #ぷちさんじ 】最新話を公開📺 携帯電話で猫屋敷美紅との世代間ギャップを感じる五木左京【漫画】 @Itsuki_Sakyo @Nekoyashiki_39 ▼YouTubeはコチラ youtube.com/shorts/tEmhMyI…",
+                                 "published_at_jst":  "2026-12-10T19:45:06.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T23:50:02.7948215+09:00"
+                             },
+                             {
+                                 "id":  "2130973512227774598",
+                                 "url":  "https://x.com/nijisanji_app/status/2130973512227774598",
+                                 "text":  "今週の「木7!ろふまお塾」公開！ 詳細は引用元をチェック！👀 #ろふまお塾",
+                                 "published_at_jst":  "2026-12-10T19:30:51.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T23:50:02.7948215+09:00"
+                             },
+                             {
+                                 "id":  "2130967052475371787",
+                                 "url":  "https://x.com/nijisanji_app/status/2130967052475371787",
+                                 "text":  "【 #にじたうんかすたむ おめかしコーデ グッズ 在庫追加開始のお知らせ】 ご好評につき一部完売しております『にじたうんかすたむ おめかしコーデ』グッズにつきまして、 ＜12/10(木)19:00＞より「スタンド」の在庫追加を開始しました。 ▼商品ページ shop.nijisanji.jp/TAG_747 Show more",
+                                 "published_at_jst":  "2026-12-10T19:05:11.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T23:50:02.7948215+09:00"
+                             },
+                             {
+                                 "id":  "2130965843387498533",
+                                 "url":  "https://x.com/nijisanji_app/status/2130965843387498533",
+                                 "text":  "【 #にじたうん 10ちょうめ 在庫追加開始のお知らせ】 ご好評につき完売しております『にじたうん 10ちょうめ』につきまして、 ＜12/10(木)19:00＞よりの在庫追加を開始しました。 ▼商品ページ shop.nijisanji.jp/TAG_758 ※追加分のお届け時期については販売ページをご確認ください。",
+                                 "published_at_jst":  "2026-12-10T19:00:23.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T23:50:02.7948215+09:00"
+                             },
+                             {
+                                 "id":  "2130963670050181322",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130963670050181322",
+                                 "text":  "🌟今日20:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• Potato Please🥔🥔 6万個のジャガイモを剥くバイトやるぞおおおおおおおおおおおおおおおおおおおおお！！！ youtube.com/live/jUC3mrgsq…",
+                                 "published_at_jst":  "2026-12-10T18:51:44.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T23:50:02.7948215+09:00"
+                             },
+                             {
+                                 "id":  "2130951995372732821",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130951995372732821",
+                                 "text":  "💘short投稿したよ💘 ネスくんの！とっておきの一撃を！踊ってみたよ〜〜っദ്ദി＞ᴗ＜)🎀 可愛すぎて一目惚れしたボカロ曲🎧 youtube.com/shorts/suY7D6o…",
+                                 "published_at_jst":  "2026-12-10T18:05:21.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-10T23:50:02.7948215+09:00"
+                             },
                              {
                                  "id":  "2130905456738746857",
                                  "url":  "https://x.com/nijisanji_app/status/2130905456738746857",
@@ -157,62 +204,6 @@
                                  "text":  "『にじさんじのB級バラエティ(仮)』第125回、ありがとうございました。 うめー梅酒！オリジナル梅酒も梅ーです！ 次回は＜12/22(火)24:00＞放送予定！お楽しみに！ ▽今回の放送はこちら youtu.be/d9fAagq-_-o #にじバラ仮",
                                  "published_at_jst":  "2026-12-09T00:45:07.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-09T07:50:02.0889673+09:00"
-                             },
-                             {
-                                 "id":  "2130298034559012903",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130298034559012903",
-                                 "text":  "配信開始！",
-                                 "published_at_jst":  "2026-12-08T22:46:45.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
-                             },
-                             {
-                                 "id":  "2130279492602261998",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130279492602261998",
-                                 "text":  "🌟今日22:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• 叶カンパニーで久々ふぁすも！！👻 大型アプデ来たらしい！！楽しみ～～！！ youtube.com/live/nG-K1tRpK…",
-                                 "published_at_jst":  "2026-12-08T21:33:04.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
-                             },
-                             {
-                                 "id":  "2130276476687917157",
-                                 "url":  "https://x.com/nijisanji_app/status/2130276476687917157",
-                                 "text":  "【にじさんじの「おかしなじかん」 次回予告🍬】 📅放送日時：12/24(木) 20:00〜 👤MC： #夢追翔 👥ゲスト： #弦月藤士郎 #榊ネス #山田龍一郎 🔽ご視聴はこちら live.nicovideo.jp/watch/lv351925… お楽しみに❗️",
-                                 "published_at_jst":  "2026-12-08T21:21:05.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
-                             },
-                             {
-                                 "id":  "2130276229404303447",
-                                 "url":  "https://x.com/nijisanji_app/status/2130276229404303447",
-                                 "text":  "にじさんじの「おかしなじかん」をご覧いただき、ありがとうございました🍬 🔽タイムシフト視聴期間は、12/22(火)23:59まで❗️ live.nicovideo.jp/watch/lv351782… 📺 #にじかし 無料パートアーカイブは、 12/22(火)にじさんじ公式YouTubeチャンネルへ投稿予定です✨",
-                                 "published_at_jst":  "2026-12-08T21:20:06.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
-                             },
-                             {
-                                 "id":  "2130256315234881844",
-                                 "url":  "https://x.com/nijisanji_app/status/2130256315234881844",
-                                 "text":  "🎮 #にじクアドラ VALORANT部門 チーム発表！⚡️ VALORANT で戦うチームメンバーとチームコーチはこちら！！ 🗓本戦：12月12日(土)14:00〜 🎥にじさんじ公式YouTubeチャンネル 本戦までの練習もお楽しみに！",
-                                 "published_at_jst":  "2026-12-08T20:00:58.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
-                             },
-                             {
-                                 "id":  "2130253591466377549",
-                                 "url":  "https://x.com/nijisanji_app/status/2130253591466377549",
-                                 "text":  "【にじさんじの「おかしなじかん」 このあと20時からスタート🍬】 番組の感想は、 #にじかし をつけてぜひ投稿してください❗️ 🔽ご視聴はこちら live.nicovideo.jp/watch/lv351782…",
-                                 "published_at_jst":  "2026-12-08T19:50:09.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
-                             },
-                             {
-                                 "id":  "2130217527674581026",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130217527674581026",
-                                 "text":  "星くずが長年欲しがってたコイツも作りました ほんとに買うんだよね？？？？？欲しいって言ってたよね？？？？本気なんだよね？？？？？？？？？",
-                                 "published_at_jst":  "2026-12-08T17:26:50.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
-                             },
-                             {
-                                 "id":  "2130215427817251070",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130215427817251070",
-                                 "text":  "ソロライブのグッズ情報きたあああああああああああああああああ❣️❣️ 可愛いをいーーっぱい詰め込んだよ！！ 前回から更に進化した星型ペンラも！🪄 どれも良すぎじゃない？？？( ࠫ⁃̀⩊⁃́ ࠫ )✧ 明日の18時から販売開始！🎀✨️",
-                                 "published_at_jst":  "2026-12-08T17:18:30.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-08T23:50:03.1209353+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
