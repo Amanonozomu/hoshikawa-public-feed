@@ -1,35 +1,63 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-11T07:50:01.9653844+09:00",
+    "collected_at_jst":  "2026-12-11T15:50:02.1021950+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-11T07:50:02.6963539+09:00",
+                         "checked_at_jst":  "2026-12-11T15:50:02.9399716+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-11T07:50:03.4923833+09:00",
+                         "checked_at_jst":  "2026-12-11T15:50:03.7988012+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-11T07:50:04.0326356+09:00",
+                         "checked_at_jst":  "2026-12-11T15:50:04.2208490+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-
+                                    "2131237677576134918"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2131237677576134918",
+                                 "url":  "https://x.com/nijisanji_app/status/2131237677576134918",
+                                 "text":  "カードを組み合わせて“神回”を作り出せ！ シェリン\u0026ベルモンドが『トキメキ！次回予告学園』に挑戦！ 一番見たくなる次回予告を生み出すのは誰だ…！？ #ロクフリにじさんじ \u003c\u003c 本日12/11(金)19時 \u003e\u003eプレミア公開！ youtu.be/2vTZ46ow21k",
+                                 "published_at_jst":  "2026-12-11T13:00:33.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-11T15:50:02.1021950+09:00"
+                             },
+                             {
+                                 "id":  "2131225017128222930",
+                                 "url":  "https://x.com/nijisanji_app/status/2131225017128222930",
+                                 "text":  "【📢 #にじさんじウィンターデート2025ボイス 再販売中！】 #にじストア にて再販中の「にじさんじウィンターデート2025～Starlit Snowfall Voice～」 再販期間は＜ 12/14(月)23:59 ＞まで！ また、キービジュアルのグッズも一部販売中！お見逃しなく👀 再販売ページはこちら！▼ Show more",
+                                 "published_at_jst":  "2026-12-11T12:10:14.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-11T15:50:02.1021950+09:00"
+                             },
+                             {
+                                 "id":  "2131222545361986015",
+                                 "url":  "https://x.com/nijisanji_app/status/2131222545361986015",
+                                 "text":  "【🎂誕生日グッズ＆ボイス販売決定！】 でびでび・でびる( @debidebiru_sama )の誕生日を記念した『誕生日グッズ＆ボイス2026』 ＜ 12/18(金)18:00 ＞から、にじさんじオフィシャルストア にて販売決定！ shop.nijisanji.jp #にじストア",
+                                 "published_at_jst":  "2026-12-11T12:00:25.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-11T15:50:02.1021950+09:00"
+                             },
+                             {
+                                 "id":  "2131207540373700745",
+                                 "url":  "https://x.com/nijisanji_app/status/2131207540373700745",
+                                 "text":  "12月10日(木)12:00より受付開始の以下現地チケットに関しまして、対象ファンクラブ追加と受付期間の延長をお知らせいたします。 ▼対象公演・チケット 劇場版 七次元生徒会！ 〜ずっと一緒大作戦！〜 ◾️にじさんじ総合・個人ファンクラブ先行抽選 ▼追加対象ファンクラブ(個人) Show more",
+                                 "published_at_jst":  "2026-12-11T11:00:48.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-11T15:50:02.1021950+09:00"
+                             },
                              {
                                  "id":  "2130982169724248230",
                                  "url":  "https://x.com/Sara_Hoshikawa/status/2130982169724248230",
@@ -162,41 +190,6 @@
                                  "text":  "ソロライブのグッズ販売開始❣️❣️ どれもめーっちゃ可愛いから是非ゲットしてねっ꒰⁔՞•⤙•՞⁔꒱🤍💛 🌟ご購入はこちら shop.nijisanji.jp/TAG_1317 ※受注販売ではなく在庫販売となります",
                                  "published_at_jst":  "2026-12-09T18:07:40.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-09T23:50:02.2002780+09:00"
-                             },
-                             {
-                                 "id":  "2130544725392511437",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2130544725392511437",
-                                 "text":  "おはよ〜〜\u003e ̫ \u003c♪♪ ディスプレイコンテスト優勝🎉 アニメイト名古屋店さん素敵な飾り付けありがとうございますദ്ദി＞ᴗ＜)🎀",
-                                 "published_at_jst":  "2026-12-09T15:07:00.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
-                             },
-                             {
-                                 "id":  "2130543041043992640",
-                                 "url":  "https://x.com/nijisanji_app/status/2130543041043992640",
-                                 "text":  "📣 #PR #にじパブジマップ応募 📣 PUBG MOBILE×にじさんじ コラボ企画として、ユーザーの皆さんが制作したクラグラマップを大募集✨ マップアイデアのみでの応募も大歓迎！ 応募方法や期間などの詳細は引用元をチェック！👀 #PUBGモバイル",
-                                 "published_at_jst":  "2026-12-09T15:00:19.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
-                             },
-                             {
-                                 "id":  "2130527970884510036",
-                                 "url":  "https://x.com/nijisanji_app/status/2130527970884510036",
-                                 "text":  "༻࿐ ✦ ✧ ✦ ࿐༺ #不破湊_ECLIPSE デジタルキャンペーン開始！🎉 ༻࿐ ✦ ✧ ✦ ࿐༺ 不破湊 New Single『ECLIPSE』の発売を記念したデジタルキャンペーンがスタート！ ✧『ECLIPSE』ダウンロードキャンペーン ✏️応募フォーム： forms.gle/3GAno4abNpqPQN… Show more",
-                                 "published_at_jst":  "2026-12-09T14:00:26.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
-                             },
-                             {
-                                 "id":  "2130515296729600410",
-                                 "url":  "https://x.com/nijisanji_app/status/2130515296729600410",
-                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 ライブビューイング上映劇場追加決定！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Show more",
-                                 "published_at_jst":  "2026-12-09T13:10:04.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
-                             },
-                             {
-                                 "id":  "2130514034034385079",
-                                 "url":  "https://x.com/nijisanji_app/status/2130514034034385079",
-                                 "text":  "【 #にじたうんかすたむ おめかしコーデ グッズ 在庫追加決定のお知らせ】 ご好評につき一部完売しておりました『にじたうんかすたむ おめかしコーデ』グッズにつきまして、 「スタンド」の在庫追加が決定しました。 ＜12/10(木)19:00＞より在庫追加を開始いたします。 ▼販売ページはこちら Show more",
-                                 "published_at_jst":  "2026-12-09T13:05:03.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-09T15:50:01.9824037+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
