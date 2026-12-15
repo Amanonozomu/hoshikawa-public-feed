@@ -1,35 +1,85 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-15T15:50:03.0284848+09:00",
+    "collected_at_jst":  "2026-12-15T23:50:02.8901481+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-15T15:50:03.7483568+09:00",
+                         "checked_at_jst":  "2026-12-15T23:50:03.6472972+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-15T15:50:05.1881602+09:00",
+                         "checked_at_jst":  "2026-12-15T23:50:05.0691394+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-15T15:50:05.7284634+09:00",
+                         "checked_at_jst":  "2026-12-15T23:50:05.6497279+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-
+                                    "2132834920657740066",
+                                    "2132835492823724085"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2132835492823724085",
+                                 "url":  "https://x.com/Hoshikawa_sub/status/2132835492823724085",
+                                 "text":  "提出しないといけないものがたくんあるのに、喉から声がでないᵕ_ᵕ̥̥ 休み全然足りてないᵕ_ᵕ̥̥",
+                                 "published_at_jst":  "2026-12-15T22:49:42.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
+                             },
+                             {
+                                 "id":  "2132834920657740066",
+                                 "url":  "https://x.com/Hoshikawa_sub/status/2132834920657740066",
+                                 "text":  "言うの忘れてたきょうおやすみ！🙏🏻",
+                                 "published_at_jst":  "2026-12-15T22:47:25.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
+                             },
+                             {
+                                 "id":  "2132792400867373562",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2132792400867373562",
+                                 "text":  "❄️short投稿したよ❄️ たまにはゆるく。🫶🏻 youtube.com/shorts/qjcKW1G…",
+                                 "published_at_jst":  "2026-12-15T19:58:28.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
+                             },
+                             {
+                                 "id":  "2132790297067426164",
+                                 "url":  "https://x.com/nijisanji_app/status/2132790297067426164",
+                                 "text":  "まもなく「超!VOLTACTION」放送開始！ 詳細は引用元をチェック！👀 #超ヴォルタ",
+                                 "published_at_jst":  "2026-12-15T19:50:06.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
+                             },
+                             {
+                                 "id":  "2132770234704789686",
+                                 "url":  "https://x.com/nijisanji_app/status/2132770234704789686",
+                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 #PR #推し旅 開催中🌈🕒！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ 東海道新幹線限定Movieなど、 移動中に楽しめるコンテンツが盛りだくさん🚅✨ Show more",
+                                 "published_at_jst":  "2026-12-15T18:30:23.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
+                             },
+                             {
+                                 "id":  "2132762737126289707",
+                                 "url":  "https://x.com/nijisanji_app/status/2132762737126289707",
+                                 "text":  "【 #めにまにピラミッドボイス ライバー企画ボイス販売開始！】 本日よりにじストアにて、 桜凛月、セフィナ、長尾景、一橋綾人、渚トラウトによるライバー企画ボイスの販売を開始いたしました！ ■販売ページはこちら！ shop.nijisanji.jp/dig-k-00093.ht… 本商品はボイスアプリ対応！▼ Show more",
+                                 "published_at_jst":  "2026-12-15T18:00:36.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
+                             },
+                             {
+                                 "id":  "2132760408675283295",
+                                 "url":  "https://x.com/nijisanji_app/status/2132760408675283295",
+                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 開催まであと4日！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ #にじきみ 12月19日(土)・20日(日)開催✨️ カウントダウンを担当するのは🩵 #栞葉るり Show more",
+                                 "published_at_jst":  "2026-12-15T17:51:20.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
+                             },
                              {
                                  "id":  "2132679603936440777",
                                  "url":  "https://x.com/nijisanji_app/status/2132679603936440777",
@@ -190,41 +240,6 @@
                                  "text":  "【新人特番「FAC2RSからのお届け便！」本日生配信！】 本日12/14(月)20:00より 双子の郵便屋さんユニットFAC2RS( @Lueur_Facteur \u0026 @Robuste_Facteur )が公式特番に初登場📮✉️ Instagram： instagram.com/fac2rs/ 番組では、新人2名のプロフを先輩ゲストライバーと一緒に深掘り📝 Show more",
                                  "published_at_jst":  "2026-12-14T12:10:11.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-14T15:50:02.0808630+09:00"
-                             },
-                             {
-                                 "id":  "2132057837828534611",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2132057837828534611",
-                                 "text":  "🎀short投稿したよ🎀 グッズ化した星川ボールたちと🎶 Cheeky Winkദ്ദി＞ᴗ＜)✨️ youtube.com/shorts/CefmEJo…",
-                                 "published_at_jst":  "2026-12-13T19:19:34.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-13T23:50:01.9458777+09:00"
-                             },
-                             {
-                                 "id":  "2132052945500070084",
-                                 "url":  "https://x.com/nijisanji_app/status/2132052945500070084",
-                                 "text":  "【📢 #にじさんじウィンターデート2025ボイス 再販期間のお知らせ】 #にじストア にて再販中の 「にじさんじウィンターデート2025～Starlit Snowfall Voice～」 また、キービジュアルのグッズも一部販売中！お見逃しなく👀 販売期間は＜ 明日12/14(月)23:59 ＞ まで！ 再販売ページはこちら！▼ Show more",
-                                 "published_at_jst":  "2026-12-13T19:00:08.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-13T23:50:01.9458777+09:00"
-                             },
-                             {
-                                 "id":  "2132040855284564330",
-                                 "url":  "https://x.com/nijisanji_app/status/2132040855284564330",
-                                 "text":  "【 #CookiePalette グッズ紹介①】 まるでクッキーのようなアイテムをご紹介！ キーホルダーは食べかけクッキーのデザインがポイント🍪✨ クッキー型ポーチは、ビスケットサンドのようなデザインが可愛く、小物入れにぴったりのサイズ感です！ ▼商品ページ shop.nijisanji.jp/TAG_1315",
-                                 "published_at_jst":  "2026-12-13T18:12:05.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-13T23:50:01.9458777+09:00"
-                             },
-                             {
-                                 "id":  "2132040360377614490",
-                                 "url":  "https://x.com/nijisanji_app/status/2132040360377614490",
-                                 "text":  "【 #CookiePalette 販売決定！】 12/14(月)18:00より にじストア にて、 アルス・アルマル、魁星、弦月藤士郎、椎名唯華、健屋花那、夢追翔による 『Cookie Palette』グッズの販売が決定！ 詳細はツリーをチェック！",
-                                 "published_at_jst":  "2026-12-13T18:10:07.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-13T23:50:01.9458777+09:00"
-                             },
-                             {
-                                 "id":  "2132038173513662652",
-                                 "url":  "https://x.com/nijisanji_app/status/2132038173513662652",
-                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 開催まであと6日！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ #にじきみ 12月19日(土)・20日(日)開催✨️ カウントダウンを担当するのは💛 #立伝都々 Show more",
-                                 "published_at_jst":  "2026-12-13T18:01:26.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-13T23:50:01.9458777+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
