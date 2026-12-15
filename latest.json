@@ -1,35 +1,63 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-15T07:50:02.2689223+09:00",
+    "collected_at_jst":  "2026-12-15T15:50:03.0284848+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-15T07:50:02.8429118+09:00",
+                         "checked_at_jst":  "2026-12-15T15:50:03.7483568+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-15T07:50:03.6762731+09:00",
+                         "checked_at_jst":  "2026-12-15T15:50:05.1881602+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-15T07:50:04.1380073+09:00",
+                         "checked_at_jst":  "2026-12-15T15:50:05.7284634+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2132603035696128121"
+
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2132679603936440777",
+                                 "url":  "https://x.com/nijisanji_app/status/2132679603936440777",
+                                 "text":  "【ANYCOLOR MAGAZINE 記事公開！📰】 XSOLEILマネージャー座談会 代弁者でありビジネスパートナーとして、チームでユニットに寄り添う magazine.anycolor.co.jp/articles/62178… #エニマガ のスクショ投稿時はURLの併記をお願いいたします📝 #XSOLEIL",
+                                 "published_at_jst":  "2026-12-15T12:30:15.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T15:50:03.0284848+09:00"
+                             },
+                             {
+                                 "id":  "2132673308621701552",
+                                 "url":  "https://x.com/nijisanji_app/status/2132673308621701552",
+                                 "text":  "【 #にじさんじ甘えんぼボイス 再販決定！】 12/18(金)11:00から、にじさんじオフィシャルストアにて 「にじさんじ 甘えんぼボイス」の再販売が決定いたしました！ にじストアはこちら▼ shop.nijisanji.jp 再販売されるボイスは「にじストアボイスアプリ」でも再生できます。 Show more",
+                                 "published_at_jst":  "2026-12-15T12:05:14.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T15:50:03.0284848+09:00"
+                             },
+                             {
+                                 "id":  "2132672051945341429",
+                                 "url":  "https://x.com/nijisanji_app/status/2132672051945341429",
+                                 "text":  "【🎂誕生日グッズ＆ボイス販売決定！】 轟京子( @KT_seeds )の誕生日を記念した『誕生日グッズ＆ボイス2026』 ＜ 12/22(火)18:00 ＞から、にじさんじオフィシャルストア にて販売決定！ shop.nijisanji.jp #にじストア",
+                                 "published_at_jst":  "2026-12-15T12:00:14.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T15:50:03.0284848+09:00"
+                             },
+                             {
+                                 "id":  "2132653150528217456",
+                                 "url":  "https://x.com/nijisanji_app/status/2132653150528217456",
+                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 ライブビューイングチケット情報！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Show more",
+                                 "published_at_jst":  "2026-12-15T10:45:08.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-15T15:50:03.0284848+09:00"
+                             },
                              {
                                  "id":  "2132603035696128121",
                                  "url":  "https://x.com/Sara_Hoshikawa/status/2132603035696128121",
@@ -197,20 +225,6 @@
                                  "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 開催まであと6日！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ #にじきみ 12月19日(土)・20日(日)開催✨️ カウントダウンを担当するのは💛 #立伝都々 Show more",
                                  "published_at_jst":  "2026-12-13T18:01:26.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-13T23:50:01.9458777+09:00"
-                             },
-                             {
-                                 "id":  "2131963045320782031",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2131963045320782031",
-                                 "text":  "配信開始！",
-                                 "published_at_jst":  "2026-12-13T13:02:54.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-13T15:50:02.6926922+09:00"
-                             },
-                             {
-                                 "id":  "2131932114723782768",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2131932114723782768",
-                                 "text":  "🌟今日13:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• 完全初見！魔法少女ノ魔女裁判🎀 おはよ！ねえ！ありえん楽しみ！ ここから何が起きるんだ！！！！！！！！ youtube.com/live/XR41K-6T8…",
-                                 "published_at_jst":  "2026-12-13T11:00:00.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-13T15:50:02.6926922+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
