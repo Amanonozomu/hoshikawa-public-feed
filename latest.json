@@ -1,35 +1,49 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-17T07:50:01.8197707+09:00",
+    "collected_at_jst":  "2026-12-17T15:53:33.4494033+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-17T07:50:02.3226557+09:00",
+                         "checked_at_jst":  "2026-12-17T15:58:53.1783662+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-17T07:50:03.5018383+09:00",
+                         "checked_at_jst":  "2026-12-17T15:59:05.0855818+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-17T07:50:03.9566653+09:00",
+                         "checked_at_jst":  "2026-12-17T15:59:05.6417133+09:00",
                          "http_status":  200,
-                         "state":  "page_only",
-                         "posts_with_text":  0
+                         "state":  "posts_with_text",
+                         "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-
+                                    "2133427085691830694"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2133427085691830694",
+                                 "url":  "https://x.com/nijisanji_app/status/2133427085691830694",
+                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 配信視聴チケット情報！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Show more",
+                                 "published_at_jst":  "2026-12-17T14:00:29.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T15:53:33.4494033+09:00"
+                             },
+                             {
+                                 "id":  "2133399341050257469",
+                                 "url":  "https://x.com/nijisanji_app/status/2133399341050257469",
+                                 "text":  "ゲスト・重大告知あり！ #ろふまおクリスマス 3D生配信🎉 本日12/17(木)19時30分より開始！ 📹待機所 youtube.com/live/sGYADsfe_…",
+                                 "published_at_jst":  "2026-12-17T12:10:14.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T15:53:33.4494033+09:00"
+                             },
                              {
                                  "id":  "2133170545000952118",
                                  "url":  "https://x.com/nijisanji_app/status/2133170545000952118",
@@ -162,34 +176,6 @@
                                  "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 開催まであと4日！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ #にじきみ 12月19日(土)・20日(日)開催✨️ カウントダウンを担当するのは🩵 #栞葉るり Show more",
                                  "published_at_jst":  "2026-12-15T17:51:20.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
-                             },
-                             {
-                                 "id":  "2132679603936440777",
-                                 "url":  "https://x.com/nijisanji_app/status/2132679603936440777",
-                                 "text":  "【ANYCOLOR MAGAZINE 記事公開！📰】 XSOLEILマネージャー座談会 代弁者でありビジネスパートナーとして、チームでユニットに寄り添う magazine.anycolor.co.jp/articles/62178… #エニマガ のスクショ投稿時はURLの併記をお願いいたします📝 #XSOLEIL",
-                                 "published_at_jst":  "2026-12-15T12:30:15.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T15:50:03.0284848+09:00"
-                             },
-                             {
-                                 "id":  "2132673308621701552",
-                                 "url":  "https://x.com/nijisanji_app/status/2132673308621701552",
-                                 "text":  "【 #にじさんじ甘えんぼボイス 再販決定！】 12/18(金)11:00から、にじさんじオフィシャルストアにて 「にじさんじ 甘えんぼボイス」の再販売が決定いたしました！ にじストアはこちら▼ shop.nijisanji.jp 再販売されるボイスは「にじストアボイスアプリ」でも再生できます。 Show more",
-                                 "published_at_jst":  "2026-12-15T12:05:14.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T15:50:03.0284848+09:00"
-                             },
-                             {
-                                 "id":  "2132672051945341429",
-                                 "url":  "https://x.com/nijisanji_app/status/2132672051945341429",
-                                 "text":  "【🎂誕生日グッズ＆ボイス販売決定！】 轟京子( @KT_seeds )の誕生日を記念した『誕生日グッズ＆ボイス2026』 ＜ 12/22(火)18:00 ＞から、にじさんじオフィシャルストア にて販売決定！ shop.nijisanji.jp #にじストア",
-                                 "published_at_jst":  "2026-12-15T12:00:14.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T15:50:03.0284848+09:00"
-                             },
-                             {
-                                 "id":  "2132653150528217456",
-                                 "url":  "https://x.com/nijisanji_app/status/2132653150528217456",
-                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 ライブビューイングチケット情報！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Show more",
-                                 "published_at_jst":  "2026-12-15T10:45:08.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T15:50:03.0284848+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
