@@ -1,35 +1,85 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-17T15:53:33.4494033+09:00",
+    "collected_at_jst":  "2026-12-17T23:50:04.9395381+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-17T15:58:53.1783662+09:00",
+                         "checked_at_jst":  "2026-12-17T23:50:11.2099622+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-17T15:59:05.0855818+09:00",
+                         "checked_at_jst":  "2026-12-17T23:50:19.3304154+09:00",
                          "http_status":  200,
-                         "state":  "posts_with_text",
-                         "posts_with_text":  5
+                         "state":  "page_only",
+                         "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-17T15:59:05.6417133+09:00",
+                         "checked_at_jst":  "2026-12-17T23:50:19.9902796+09:00",
                          "http_status":  200,
                          "state":  "posts_with_text",
                          "posts_with_text":  5
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2133427085691830694"
+                                    "2133571472409149848",
+                                    "2133533382168727853"
                                 ],
     "recent_posts_48h":  [
+                             {
+                                 "id":  "2133571472409149848",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2133571472409149848",
+                                 "text":  "モイ！iPadからキャス配信中 -",
+                                 "published_at_jst":  "2026-12-17T23:34:13.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T23:50:04.9395381+09:00"
+                             },
+                             {
+                                 "id":  "2133533382168727853",
+                                 "url":  "https://x.com/nijisanji_app/status/2133533382168727853",
+                                 "text":  "𖥔𖥔𖥔 ━━━━━━━━━━ #ROFMAO_RUNITBACK #ROFMAO_3rdライブ CD予約開始＆ライブ特設サイトオープン ━━━━━━━━━━ 𖥔𖥔𖥔 シングルEP「RUN IT BACK」3月17日(水)発売！ 「ROF-MAO 3rd LIVE - TRI Λll IN」5月16日(日) 開催！ ▼プレスリリース prtimes.jp/main/html/rd/p… Show more",
+                                 "published_at_jst":  "2026-12-17T21:02:52.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T23:50:04.9395381+09:00"
+                             },
+                             {
+                                 "id":  "2133513855628452157",
+                                 "url":  "https://x.com/nijisanji_app/status/2133513855628452157",
+                                 "text":  "【 #ぷちさんじ 】最新話を公開📺 十河ののは、蝸堂みかるとのコラボに負い目を感じる一橋綾人【漫画】 @Aya10_1tsubashi @Togawa_Nonoha @Kadou_Mikaru ▼YouTubeはコチラ youtube.com/shorts/9KOOMF3…",
+                                 "published_at_jst":  "2026-12-17T19:45:16.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T23:50:04.9395381+09:00"
+                             },
+                             {
+                                 "id":  "2133507420160962792",
+                                 "url":  "https://x.com/nijisanji_app/status/2133507420160962792",
+                                 "text":  "【にじストア内一部サイト 緊急メンテナンスのお知らせ】 サービスの安全性確保のため、にじストア内一部サイトにつきまして、以下の日時で緊急メンテナンスを実施いたします。 お客様の情報とサービスの安全を守るための予防措置であり、不正アクセスに伴う対応ではございません。 Show more",
+                                 "published_at_jst":  "2026-12-17T19:19:42.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T23:50:04.9395381+09:00"
+                             },
+                             {
+                                 "id":  "2133502720598491634",
+                                 "url":  "https://x.com/nijisanji_app/status/2133502720598491634",
+                                 "text":  "【 #にじさんじ事件簿 ～零下の子守歌(ララバイ)～ 在庫追加決定のお知らせ】 ご好評につき完売しておりました下記の一部商品につきまして、 12/22(火)18:00より在庫追加を行います。 ・缶バッジ(剣持刀也/シェリン・バーガンディ/社築) ・小説＆しおり Show more",
+                                 "published_at_jst":  "2026-12-17T19:01:01.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T23:50:04.9395381+09:00"
+                             },
+                             {
+                                 "id":  "2133491635627630882",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2133491635627630882",
+                                 "text":  "再販のお知らせ❗️ 星川ボールたちが増えるらしい❗️ 野生にかえると何するかわかんないので是非皆さん引き取ってください",
+                                 "published_at_jst":  "2026-12-17T18:16:58.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T23:50:04.9395381+09:00"
+                             },
+                             {
+                                 "id":  "2133487368829350195",
+                                 "url":  "https://x.com/Sara_Hoshikawa/status/2133487368829350195",
+                                 "text":  "🌟12/18(金)22:30 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• PUBG MOBILEで遊ぶよおおおおお！✨ 2026年にライバーのみんながプレイしたクラグラマップを振り返るぞっ！ 楽しみ～～～～！🎀 🧡ダウンロードここから battlegroundsmobile.go.link/?adj_t=25llwp3… 配信ここ🔗 youtube.com/live/wmx4lVVlB… #PUBGモバイル #PR",
+                                 "published_at_jst":  "2026-12-17T18:00:01.0000000+09:00",
+                                 "first_seen_at_jst":  "2026-12-17T23:50:04.9395381+09:00"
+                             },
                              {
                                  "id":  "2133427085691830694",
                                  "url":  "https://x.com/nijisanji_app/status/2133427085691830694",
@@ -127,55 +177,6 @@
                                  "text":  "🎬 ━ ℕ𝕠𝕨 𝕆𝕟 𝕊𝕥𝕒𝕘𝕖 ━ 🎬 #七次元生徒会_ミュージカル ファンクラブ先行抽選情報🔔 🎶━━━━━━━━━━🎶 劇場版 七次元生徒会！ 〜ずっと一緒大作戦！〜 レオス・ヴィンセント個人ファンクラブ先行抽選のお申し込みが本日よりスタート 🎥受付期間 12月16日(水) 12:00〜12月20日(日) Show more",
                                  "published_at_jst":  "2026-12-16T11:45:16.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-16T15:50:01.8458844+09:00"
-                             },
-                             {
-                                 "id":  "2132835492823724085",
-                                 "url":  "https://x.com/Hoshikawa_sub/status/2132835492823724085",
-                                 "text":  "提出しないといけないものがたくんあるのに、喉から声がでないᵕ_ᵕ̥̥ 休み全然足りてないᵕ_ᵕ̥̥",
-                                 "published_at_jst":  "2026-12-15T22:49:42.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
-                             },
-                             {
-                                 "id":  "2132834920657740066",
-                                 "url":  "https://x.com/Hoshikawa_sub/status/2132834920657740066",
-                                 "text":  "言うの忘れてたきょうおやすみ！🙏🏻",
-                                 "published_at_jst":  "2026-12-15T22:47:25.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
-                             },
-                             {
-                                 "id":  "2132792400867373562",
-                                 "url":  "https://x.com/Sara_Hoshikawa/status/2132792400867373562",
-                                 "text":  "❄️short投稿したよ❄️ たまにはゆるく。🫶🏻 youtube.com/shorts/qjcKW1G…",
-                                 "published_at_jst":  "2026-12-15T19:58:28.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
-                             },
-                             {
-                                 "id":  "2132790297067426164",
-                                 "url":  "https://x.com/nijisanji_app/status/2132790297067426164",
-                                 "text":  "まもなく「超!VOLTACTION」放送開始！ 詳細は引用元をチェック！👀 #超ヴォルタ",
-                                 "published_at_jst":  "2026-12-15T19:50:06.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
-                             },
-                             {
-                                 "id":  "2132770234704789686",
-                                 "url":  "https://x.com/nijisanji_app/status/2132770234704789686",
-                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 #PR #推し旅 開催中🌈🕒！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ 東海道新幹線限定Movieなど、 移動中に楽しめるコンテンツが盛りだくさん🚅✨ Show more",
-                                 "published_at_jst":  "2026-12-15T18:30:23.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
-                             },
-                             {
-                                 "id":  "2132762737126289707",
-                                 "url":  "https://x.com/nijisanji_app/status/2132762737126289707",
-                                 "text":  "【 #めにまにピラミッドボイス ライバー企画ボイス販売開始！】 本日よりにじストアにて、 桜凛月、セフィナ、長尾景、一橋綾人、渚トラウトによるライバー企画ボイスの販売を開始いたしました！ ■販売ページはこちら！ shop.nijisanji.jp/dig-k-00093.ht… 本商品はボイスアプリ対応！▼ Show more",
-                                 "published_at_jst":  "2026-12-15T18:00:36.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
-                             },
-                             {
-                                 "id":  "2132760408675283295",
-                                 "url":  "https://x.com/nijisanji_app/status/2132760408675283295",
-                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 開催まであと4日！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ #にじきみ 12月19日(土)・20日(日)開催✨️ カウントダウンを担当するのは🩵 #栞葉るり Show more",
-                                 "published_at_jst":  "2026-12-15T17:51:20.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-15T23:50:02.8901481+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
