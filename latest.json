@@ -1,34 +1,33 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-18T23:50:08.2305328+09:00",
+    "collected_at_jst":  "2026-12-19T07:50:01.9078824+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-18T23:50:10.0830359+09:00",
+                         "checked_at_jst":  "2026-12-19T07:50:02.5130325+09:00",
                          "http_status":  200,
-                         "state":  "posts_with_text",
-                         "posts_with_text":  5
+                         "state":  "page_only",
+                         "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-18T23:50:12.6337414+09:00",
+                         "checked_at_jst":  "2026-12-19T07:50:03.1481584+09:00",
                          "http_status":  200,
-                         "state":  "posts_with_text",
-                         "posts_with_text":  5
+                         "state":  "page_only",
+                         "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-18T23:50:13.9317763+09:00",
+                         "checked_at_jst":  "2026-12-19T07:50:03.4458764+09:00",
                          "http_status":  200,
-                         "state":  "posts_with_text",
-                         "posts_with_text":  5
+                         "state":  "page_only",
+                         "posts_with_text":  0
                      }
                  ],
     "recently_discovered_ids":  [
-                                    "2133935548637294843",
-                                    "2133903372889825362"
+
                                 ],
     "recent_posts_48h":  [
                              {
