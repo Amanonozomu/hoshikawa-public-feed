@@ -1,26 +1,26 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-19T23:50:02.2999642+09:00",
+    "collected_at_jst":  "2026-12-20T07:50:01.9440063+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-19T23:50:03.0216253+09:00",
+                         "checked_at_jst":  "2026-12-20T07:50:02.5612020+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-19T23:50:03.6790069+09:00",
+                         "checked_at_jst":  "2026-12-20T07:50:03.1986167+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-19T23:50:03.9918397+09:00",
+                         "checked_at_jst":  "2026-12-20T07:50:03.4916876+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
@@ -141,13 +141,6 @@
                                  "text":  "【 #にじさんじ甘えんぼボイス 再販開始！】 にじさんじオフィシャルストアにて 「にじさんじ 甘えんぼボイス」の再販売を開始いたしました！ ■販売期間 ～12/25(金)23:59まで 再販売ページはこちら！▼ shop.nijisanji.jp/DIG_TAG_167 再販売されるボイスは「にじストアボイスアプリ」でも再生できます。 Show more",
                                  "published_at_jst":  "2026-12-18T11:00:20.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-18T15:50:01.9556413+09:00"
-                             },
-                             {
-                                 "id":  "2133689878730981480",
-                                 "url":  "https://x.com/nijisanji_app/status/2133689878730981480",
-                                 "text":  "【にじストア内一部サイト緊急メンテナンス終了のお知らせ】 サービスの安全性確保のため実施しておりました、下記にじストア内一部サイトの緊急メンテナンスは終了しております。 現在はすべて通常通りご利用いただけます。 ■実施日時 12月17日(木)22:30 〜 12月18日(金)7:00 ■対象サイト Start Show more",
-                                 "published_at_jst":  "2026-12-18T07:24:43.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-18T07:50:01.9205281+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
