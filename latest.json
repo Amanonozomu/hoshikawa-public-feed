@@ -1,26 +1,26 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-19T07:50:01.9078824+09:00",
+    "collected_at_jst":  "2026-12-19T15:50:02.1674035+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-19T07:50:02.5130325+09:00",
+                         "checked_at_jst":  "2026-12-19T15:50:02.8826660+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-19T07:50:03.1481584+09:00",
+                         "checked_at_jst":  "2026-12-19T15:50:03.6443262+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-19T07:50:03.4458764+09:00",
+                         "checked_at_jst":  "2026-12-19T15:50:04.3511359+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
@@ -204,20 +204,6 @@
                                  "text":  "🌟12/18(金)22:30 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• PUBG MOBILEで遊ぶよおおおおお！✨ 2026年にライバーのみんながプレイしたクラグラマップを振り返るぞっ！ 楽しみ～～～～！🎀 🧡ダウンロードここから battlegroundsmobile.go.link/?adj_t=25llwp3… 配信ここ🔗 youtube.com/live/wmx4lVVlB… #PUBGモバイル #PR",
                                  "published_at_jst":  "2026-12-17T18:00:01.0000000+09:00",
                                  "first_seen_at_jst":  "2026-12-17T23:50:04.9395381+09:00"
-                             },
-                             {
-                                 "id":  "2133427085691830694",
-                                 "url":  "https://x.com/nijisanji_app/status/2133427085691830694",
-                                 "text":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 配信視聴チケット情報！ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⋆⁎˙✧ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 Show more",
-                                 "published_at_jst":  "2026-12-17T14:00:29.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-17T15:53:33.4494033+09:00"
-                             },
-                             {
-                                 "id":  "2133399341050257469",
-                                 "url":  "https://x.com/nijisanji_app/status/2133399341050257469",
-                                 "text":  "ゲスト・重大告知あり！ #ろふまおクリスマス 3D生配信🎉 本日12/17(木)19時30分より開始！ 📹待機所 youtube.com/live/sGYADsfe_…",
-                                 "published_at_jst":  "2026-12-17T12:10:14.0000000+09:00",
-                                 "first_seen_at_jst":  "2026-12-17T15:53:33.4494033+09:00"
                              }
                          ],
     "undated_posts_unverified":  [
