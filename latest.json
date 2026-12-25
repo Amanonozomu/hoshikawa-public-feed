@@ -1,26 +1,26 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2026-12-25T15:50:02.2880317+09:00",
+    "collected_at_jst":  "2026-12-25T23:50:09.4717099+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows ordinary HTTPS GET; only publicly visible content; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2026-12-25T15:50:02.8698397+09:00",
+                         "checked_at_jst":  "2026-12-25T23:50:18.2755204+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2026-12-25T15:50:03.5036713+09:00",
+                         "checked_at_jst":  "2026-12-25T23:51:42.5514363+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2026-12-25T15:50:03.8121299+09:00",
+                         "checked_at_jst":  "2026-12-25T23:52:02.8670161+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0
