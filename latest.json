@@ -1,12 +1,12 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2027-01-01T23:50:03.0337394+09:00",
+    "collected_at_jst":  "2027-01-02T07:50:02.5376482+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows X public GET; separate Yahoo! realtime public search previews if needed; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2027-01-01T23:50:03.7776483+09:00",
+                         "checked_at_jst":  "2027-01-02T07:50:03.0999657+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0,
@@ -16,7 +16,7 @@
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2027-01-01T23:50:05.9878040+09:00",
+                         "checked_at_jst":  "2027-01-02T07:50:04.6957629+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0,
@@ -26,7 +26,7 @@
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2027-01-01T23:50:07.0720749+09:00",
+                         "checked_at_jst":  "2027-01-02T07:50:05.7413785+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0,
@@ -46,7 +46,7 @@
                                "id":  "2138953706293146039",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138953706293146039",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "20:01",
+                               "time_label":  "昨日 20:01",
                                "id_time_jst":  "2027-01-01T20:01:18+09:00",
                                "text_preview":  "🌟今日22:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• あけおめ！！！！正月といえば福袋！🎍 そして全力ガチャ！！！！！！🍷 …"
                            },
@@ -54,7 +54,7 @@
                                "id":  "2138943388800208974",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138943388800208974",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "19:20",
+                               "time_label":  "昨日 19:20",
                                "id_time_jst":  "2027-01-01T19:20:18+09:00",
                                "text_preview":  "🩷short投稿したよ🩷 すきぴのおかげで楽しいしっ！ のんふぃく！現場行ったことあるとても可愛いっっ\u003e ̫ \u003c♪♪ youtub…"
                            },
@@ -62,7 +62,7 @@
                                "id":  "2138847791439102069",
                                "url":  "https://x.com/nijisanji_app/status/2138847791439102069",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "13:00",
+                               "time_label":  "昨日 13:00",
                                "id_time_jst":  "2027-01-01T13:00:26+09:00",
                                "text_preview":  "🎍#PR 今年もやります🌅 『#アベマでにじさんじ新春SP』 元日1/1(金・祝)17:30から、 総勢100名超のライバーによる…"
                            },
@@ -70,7 +70,7 @@
                                "id":  "2138835132064969104",
                                "url":  "https://x.com/nijisanji_app/status/2138835132064969104",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12:10",
+                               "time_label":  "昨日 12:10",
                                "id_time_jst":  "2027-01-01T12:10:07+09:00",
                                "text_preview":  "【#にじたうん 11ちょうめ 壁紙配布中🎶】 『にじたうん 11ちょうめ』の販売を記念して ゆがみん(にじさんじ)のLINE公式ア…"
                            },
@@ -78,7 +78,7 @@
                                "id":  "2138833890433474648",
                                "url":  "https://x.com/nijisanji_app/status/2138833890433474648",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12:05",
+                               "time_label":  "昨日 12:05",
                                "id_time_jst":  "2027-01-01T12:05:11+09:00",
                                "text_preview":  "【🎂誕生日グッズ＆ボイス販売決定！】 七瀬すず菜(@Suzuna_Nanase)の誕生日を記念した『誕生日グッズ＆ボイス2027』…"
                            },
@@ -86,7 +86,7 @@
                                "id":  "2138833485360234786",
                                "url":  "https://x.com/nijisanji_app/status/2138833485360234786",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12:03",
+                               "time_label":  "昨日 12:03",
                                "id_time_jst":  "2027-01-01T12:03:35+09:00",
                                "text_preview":  "【#新春にじさんじ2027 各種注意事項】 ■送料負担キャンペーン ※配送を分割した場合は1注文につき1回分をにじストアが負担いた…"
                            },
@@ -94,7 +94,7 @@
                                "id":  "2138832682603905219",
                                "url":  "https://x.com/nijisanji_app/status/2138832682603905219",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12:00",
+                               "time_label":  "昨日 12:00",
                                "id_time_jst":  "2027-01-01T12:00:23+09:00",
                                "text_preview":  "【#新春にじさんじ2027 キャンペーン開催！】 にじストア にて「新春にじさんじ2027」キャンペーンがスタート🎍✨ 各種グッズ…"
                            },
@@ -102,7 +102,7 @@
                                "id":  "2138817491027755499",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138817491027755499",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "11:00",
+                               "time_label":  "昨日 11:00",
                                "id_time_jst":  "2027-01-01T11:00:01+09:00",
                                "text_preview":  "🌟今日12:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• 進撃の巨人３Attack on Titan3✨ 2027年は進撃スター…"
                            },
@@ -110,7 +110,7 @@
                                "id":  "2138803695823540413",
                                "url":  "https://x.com/nijisanji_app/status/2138803695823540413",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "10:05",
+                               "time_label":  "昨日 10:05",
                                "id_time_jst":  "2027-01-01T10:05:12+09:00",
                                "text_preview":  "【#新春にじさんじ2027 年賀状紹介！】 本日1/1(金・祝)12:00より開催の「新春にじさんじ2027」では、 本日10:0…"
                            },
@@ -118,7 +118,7 @@
                                "id":  "2138802557703397665",
                                "url":  "https://x.com/nijisanji_app/status/2138802557703397665",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "10:00",
+                               "time_label":  "昨日 10:00",
                                "id_time_jst":  "2027-01-01T10:00:41+09:00",
                                "text_preview":  "🎍新年あけましておめでとうございます🎍 2027年も、にじさんじ\u0026NIJISANJI EN(@NIJISANJI_World)をよ…"
                            },
@@ -126,7 +126,7 @@
                                "id":  "2138669751983649028",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138669751983649028",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "1:12",
+                               "time_label":  "昨日 1:12",
                                "id_time_jst":  "2027-01-01T01:12:58+09:00",
                                "text_preview":  "だああああああああああ😭😭😭🙏🏻 x.com/fgoproject/sta…"
                            },
@@ -134,7 +134,7 @@
                                "id":  "2138656323072082102",
                                "url":  "https://x.com/nijisanji_app/status/2138656323072082102",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "0:19",
+                               "time_label":  "昨日 0:19",
                                "id_time_jst":  "2027-01-01T00:19:36+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信終了！≪≪ 白熱したアンカー戦を制したのは夜鴉組！ また、全種目の結果から 最強クラスは🎉蒼鷲組…"
                            },
@@ -142,7 +142,7 @@
                                "id":  "2138651529246876009",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138651529246876009",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "0:00",
+                               "time_label":  "昨日 0:00",
                                "id_time_jst":  "2027-01-01T00:00:33+09:00",
                                "text_preview":  "あけましておめでとうございます！！！！！！！！！！！！！！！ 2027年も全力で人生楽しむぞ！！！！！！！！！！！！！！！！！！！…"
                            },
@@ -150,7 +150,7 @@
                                "id":  "2138650233940971561",
                                "url":  "https://x.com/nijisanji_app/status/2138650233940971561",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 23:55",
+                               "time_label":  "12月31日 23:55",
                                "id_time_jst":  "2026-12-31T23:55:24+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ クラス対抗リレーのVTRクイズには不破湊、レイン・パターソンも出演！ 全クラスがバトン…"
                            },
@@ -158,7 +158,7 @@
                                "id":  "2138647144408219660",
                                "url":  "https://x.com/nijisanji_app/status/2138647144408219660",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 23:43",
+                               "time_label":  "12月31日 23:43",
                                "id_time_jst":  "2026-12-31T23:43:08+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ 最終種目は、クラス対抗リレー！ 優勝を手にするのはどのクラスか！？ YouTubeにて…"
                            },
@@ -166,7 +166,7 @@
                                "id":  "2138639070108787126",
                                "url":  "https://x.com/nijisanji_app/status/2138639070108787126",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 23:11",
+                               "time_label":  "12月31日 23:11",
                                "id_time_jst":  "2026-12-31T23:11:02+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ 休憩後は...クラス対抗 出し物対決！ 各クラス、1時間で形にすることはできるか！？ …"
                            },
@@ -174,7 +174,7 @@
                                "id":  "2138636582534135851",
                                "url":  "https://x.com/nijisanji_app/status/2138636582534135851",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 23:01",
+                               "time_label":  "12月31日 23:01",
                                "id_time_jst":  "2026-12-31T23:01:09+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ Speciale特製！体育祭弁当でお昼ごはんの時間🍙 YouTubeにて本編無料配信！…"
                            },
@@ -182,7 +182,7 @@
                                "id":  "2138635799763829245",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138635799763829245",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 22:58",
+                               "time_label":  "12月31日 22:58",
                                "id_time_jst":  "2026-12-31T22:58:03+09:00",
                                "text_preview":  "この後年越しはココ❗️❗️❗️❗️❗️ x.com/karuta_yamagam…"
                            },
@@ -190,7 +190,7 @@
                                "id":  "2138635714942353847",
                                "url":  "https://x.com/nijisanji_app/status/2138635714942353847",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 22:57",
+                               "time_label":  "12月31日 22:57",
                                "id_time_jst":  "2026-12-31T22:57:43+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ 全3競技！クラス代表戦を開催🔥 ・バドミントン ダブルス ・バスケ 1on1 ・来たれ…"
                            },
@@ -198,7 +198,7 @@
                                "id":  "2138627074726445367",
                                "url":  "https://x.com/nijisanji_app/status/2138627074726445367",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 22:23",
+                               "time_label":  "12月31日 22:23",
                                "id_time_jst":  "2026-12-31T22:23:23+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ おはようございます☀ 朝は全員でにじさんじ体操第一！ YouTubeにて本編無料配信！…"
                            },
@@ -206,7 +206,7 @@
                                "id":  "2138622725078073409",
                                "url":  "https://x.com/nijisanji_app/status/2138622725078073409",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 22:06",
+                               "time_label":  "12月31日 22:06",
                                "id_time_jst":  "2026-12-31T22:06:06+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ それぞれの宿泊部屋を紹介💤 YouTubeにて本編無料配信！ 🎥youtube.com…"
                            },
@@ -214,7 +214,7 @@
                                "id":  "2138620347826176366",
                                "url":  "https://x.com/nijisanji_app/status/2138620347826176366",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 21:56",
+                               "time_label":  "12月31日 21:56",
                                "id_time_jst":  "2026-12-31T21:56:39+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ 仲間を救うために校舎内を駆け巡る各クラス。 天宮こころが撮影した映像も、隠されたお守り…"
                            },
@@ -222,7 +222,7 @@
                                "id":  "2138613999042461795",
                                "url":  "https://x.com/nijisanji_app/status/2138613999042461795",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 21:31",
+                               "time_label":  "12月31日 21:31",
                                "id_time_jst":  "2026-12-31T21:31:25+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ 突如おばけが出現！？ 残された生徒は仲間を救うため、隠されたお守りを探すことに... …"
                            },
@@ -230,7 +230,7 @@
                                "id":  "2138611506229244020",
                                "url":  "https://x.com/nijisanji_app/status/2138611506229244020",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 21:21",
+                               "time_label":  "12月31日 21:21",
                                "id_time_jst":  "2026-12-31T21:21:31+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ にじさんじリアル野球盤 with パワフルプロ野球！ 1-0で迎えた最終回、白チームは…"
                            },
@@ -238,7 +238,7 @@
                                "id":  "2138610992498229418",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138610992498229418",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 21:19",
+                               "time_label":  "12月31日 21:19",
                                "id_time_jst":  "2026-12-31T21:19:28+09:00",
                                "text_preview":  "🎀short投稿したよ🎀 1番かわいい子にはなれない🎶 あの子は今日もso cute🎶 2026年最後のしょーとっ( ᴖ ̫ᴖ )…"
                            },
@@ -246,7 +246,7 @@
                                "id":  "2138608689225621765",
                                "url":  "https://x.com/nijisanji_app/status/2138608689225621765",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 21:10",
+                               "time_label":  "12月31日 21:10",
                                "id_time_jst":  "2026-12-31T21:10:19+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ にじさんじリアル野球盤 with パワフルプロ野球！ 1点を追いかける展開の白チームは…"
                            },
@@ -254,7 +254,7 @@
                                "id":  "2138603889683525836",
                                "url":  "https://x.com/nijisanji_app/status/2138603889683525836",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 20:51",
+                               "time_label":  "12月31日 20:51",
                                "id_time_jst":  "2026-12-31T20:51:15+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ にじさんじリアル野球盤 with パワフルプロ野球！ バッターやピッチャー、さらにはベ…"
                            },
@@ -262,7 +262,7 @@
                                "id":  "2138600066529333569",
                                "url":  "https://x.com/nijisanji_app/status/2138600066529333569",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 20:36",
+                               "time_label":  "12月31日 20:36",
                                "id_time_jst":  "2026-12-31T20:36:03+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ 野球場で繰り広げられる、にじさんじリアル野球盤 with パワフルプロ野球！ 舞元啓介…"
                            },
@@ -270,7 +270,7 @@
                                "id":  "2138598200596676646",
                                "url":  "https://x.com/nijisanji_app/status/2138598200596676646",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 20:28",
+                               "time_label":  "12月31日 20:28",
                                "id_time_jst":  "2026-12-31T20:28:38+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ キャッチして、避けて、守って、隠れて(?) アウトにならなければOKの生き残りドッジボ…"
                            },
@@ -278,7 +278,7 @@
                                "id":  "2138595025307271542",
                                "url":  "https://x.com/nijisanji_app/status/2138595025307271542",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 20:16",
+                               "time_label":  "12月31日 20:16",
                                "id_time_jst":  "2026-12-31T20:16:01+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ 校長のでびでび・でびるによる挨拶と、 月ノ美兎による選手宣誓で開幕！ ナレーションはシ…"
                            },
@@ -286,7 +286,7 @@
                                "id":  "2138594627053912211",
                                "url":  "https://x.com/nijisanji_app/status/2138594627053912211",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 20:14",
+                               "time_label":  "12月31日 20:14",
                                "id_time_jst":  "2026-12-31T20:14:26+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 配信中！≪≪ 今年は全6クラス、総勢30名が最強クラスを目指してバトル💪 YouTubeにて本編無料…"
                            },
@@ -294,7 +294,7 @@
                                "id":  "2138592752057369015",
                                "url":  "https://x.com/nijisanji_app/status/2138592752057369015",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 20:06",
+                               "time_label":  "12月31日 20:06",
                                "id_time_jst":  "2026-12-31T20:06:59+09:00",
                                "text_preview":  "≫≫ #にじさんじ学院24時 来賓者紹介！ ≪≪ 来賓者(番組MC)として、 酒寄颯馬、リゼ・ヘルエスタ、社築が配信に！ VTR映…"
                            },
@@ -302,7 +302,7 @@
                                "id":  "2138591324999983441",
                                "url":  "https://x.com/nijisanji_app/status/2138591324999983441",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 20:01",
+                               "time_label":  "12月31日 20:01",
                                "id_time_jst":  "2026-12-31T20:01:19+09:00",
                                "text_preview":  "≫≫ メン限配信も実施！ ≪≪ VTR中のMCの副音声が楽しめるメンバー限定配信を実施！ 🎥youtube.com/live/hw…"
                            },
@@ -310,7 +310,7 @@
                                "id":  "2138591211409875423",
                                "url":  "https://x.com/nijisanji_app/status/2138591211409875423",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 20:00",
+                               "time_label":  "12月31日 20:00",
                                "id_time_jst":  "2026-12-31T20:00:52+09:00",
                                "text_preview":  "≫≫ 配信開始！ ≪≪ にじさんじ学院24時 最強クラス決定戦 IN 体育祭 感想は【#にじさんじ学院24時】をつけてポストをお願…"
                            },
@@ -318,7 +318,7 @@
                                "id":  "2138529851162440008",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138529851162440008",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 15:57",
+                               "time_label":  "12月31日 15:57",
                                "id_time_jst":  "2026-12-31T15:57:03+09:00",
                                "text_preview":  "🌟今日18:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• 年末なので今年も！！！👀 リスナーの部屋見に行くよおおおおおおおおおお…"
                            },
@@ -326,7 +326,7 @@
                                "id":  "2138473997797085633",
                                "url":  "https://x.com/nijisanji_app/status/2138473997797085633",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 12:15",
+                               "time_label":  "12月31日 12:15",
                                "id_time_jst":  "2026-12-31T12:15:06+09:00",
                                "text_preview":  "【Kagami Hayato Celebration goods 制作決定！】 #加賀美ハヤト YouTube登録者数100万人達…"
                            },
@@ -334,7 +334,7 @@
                                "id":  "2138472750180450735",
                                "url":  "https://x.com/nijisanji_app/status/2138472750180450735",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 12:10",
+                               "time_label":  "12月31日 12:10",
                                "id_time_jst":  "2026-12-31T12:10:09+09:00",
                                "text_preview":  "【#新春にじさんじ2027 キャンペーンは明日からスタート！】 明日1/1(金・祝)12:00より、にじストアにて「新春にじさんじ…"
                            },
@@ -342,7 +342,7 @@
                                "id":  "2138470301948330369",
                                "url":  "https://x.com/nijisanji_app/status/2138470301948330369",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 12:00",
+                               "time_label":  "12月31日 12:00",
                                "id_time_jst":  "2026-12-31T12:00:25+09:00",
                                "text_preview":  "【🎂誕生日グッズ＆ボイス販売決定！】 鷹宮リオン(@TakamiyaRion)の誕生日を記念した『誕生日グッズ＆ボイス2027』 …"
                            },
@@ -350,7 +350,7 @@
                                "id":  "2138458946772128019",
                                "url":  "https://x.com/nijisanji_app/status/2138458946772128019",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 11:15",
+                               "time_label":  "12月31日 11:15",
                                "id_time_jst":  "2026-12-31T11:15:18+09:00",
                                "text_preview":  "🍑#ジョー・力一 出演情報🍑 本日12月31日(木) 11:30スタートの『第10回 ももいろ歌合戦』にジョー・力一が出演し「OB…"
                            },
@@ -358,7 +358,7 @@
                                "id":  "2138455707192037563",
                                "url":  "https://x.com/nijisanji_app/status/2138455707192037563",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 11:02",
+                               "time_label":  "12月31日 11:02",
                                "id_time_jst":  "2026-12-31T11:02:25+09:00",
                                "text_preview":  "【㊗「加賀美ハヤト」登録者数100万人突破！！🎉】 加賀美ハヤト(@H_KAGAMI2434) YouTubeチャンネル登録者数が…"
                            },
@@ -366,7 +366,7 @@
                                "id":  "2138455226680324111",
                                "url":  "https://x.com/nijisanji_app/status/2138455226680324111",
                                "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "昨日 11:00",
+                               "time_label":  "12月31日 11:00",
                                "id_time_jst":  "2026-12-31T11:00:31+09:00",
                                "text_preview":  "≪≪≪≪≪≪≪≪≪≪ #にじさんじ学院24時 本日12/31(木)20時から公開🎊 ≫≫≫≫≫≫≫≫≫≫ 「にじさんじ学院24時 …"
                            }
