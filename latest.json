@@ -1,12 +1,12 @@
 {
     "schema_version":  1,
-    "collected_at_jst":  "2027-01-01T07:50:02.4595494+09:00",
+    "collected_at_jst":  "2027-01-01T15:50:02.3601427+09:00",
     "first_successful_run_baseline":  false,
     "retrieval":  "Windows X public GET; separate Yahoo! realtime public search previews if needed; incomplete coverage",
     "accounts":  [
                      {
                          "profile":  "https://x.com/Sara_Hoshikawa",
-                         "checked_at_jst":  "2027-01-01T07:50:02.9343755+09:00",
+                         "checked_at_jst":  "2027-01-01T15:50:02.7590477+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0,
@@ -16,7 +16,7 @@
                      },
                      {
                          "profile":  "https://x.com/Hoshikawa_sub",
-                         "checked_at_jst":  "2027-01-01T07:50:04.4102989+09:00",
+                         "checked_at_jst":  "2027-01-01T15:50:04.0471472+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0,
@@ -26,7 +26,7 @@
                      },
                      {
                          "profile":  "https://x.com/nijisanji_app",
-                         "checked_at_jst":  "2027-01-01T07:50:05.3086498+09:00",
+                         "checked_at_jst":  "2027-01-01T15:50:05.0900926+09:00",
                          "http_status":  200,
                          "state":  "page_only",
                          "posts_with_text":  0,
@@ -42,6 +42,70 @@
 
                          ],
     "fallback_posts":  [
+                           {
+                               "id":  "2138847791439102069",
+                               "url":  "https://x.com/nijisanji_app/status/2138847791439102069",
+                               "source":  "Yahoo!リアルタイム検索",
+                               "time_label":  "13:00",
+                               "id_time_jst":  "2027-01-01T13:00:26+09:00",
+                               "text_preview":  "🎍#PR 今年もやります🌅 『#アベマでにじさんじ新春SP』 元日1/1(金・祝)17:30から、 総勢100名超のライバーによる…"
+                           },
+                           {
+                               "id":  "2138835132064969104",
+                               "url":  "https://x.com/nijisanji_app/status/2138835132064969104",
+                               "source":  "Yahoo!リアルタイム検索",
+                               "time_label":  "12:10",
+                               "id_time_jst":  "2027-01-01T12:10:07+09:00",
+                               "text_preview":  "【#にじたうん 11ちょうめ 壁紙配布中🎶】 『にじたうん 11ちょうめ』の販売を記念して ゆがみん(にじさんじ)のLINE公式ア…"
+                           },
+                           {
+                               "id":  "2138833890433474648",
+                               "url":  "https://x.com/nijisanji_app/status/2138833890433474648",
+                               "source":  "Yahoo!リアルタイム検索",
+                               "time_label":  "12:05",
+                               "id_time_jst":  "2027-01-01T12:05:11+09:00",
+                               "text_preview":  "【🎂誕生日グッズ＆ボイス販売決定！】 七瀬すず菜(@Suzuna_Nanase)の誕生日を記念した『誕生日グッズ＆ボイス2027』…"
+                           },
+                           {
+                               "id":  "2138833485360234786",
+                               "url":  "https://x.com/nijisanji_app/status/2138833485360234786",
+                               "source":  "Yahoo!リアルタイム検索",
+                               "time_label":  "12:03",
+                               "id_time_jst":  "2027-01-01T12:03:35+09:00",
+                               "text_preview":  "【#新春にじさんじ2027 各種注意事項】 ■送料負担キャンペーン ※配送を分割した場合は1注文につき1回分をにじストアが負担いた…"
+                           },
+                           {
+                               "id":  "2138832682603905219",
+                               "url":  "https://x.com/nijisanji_app/status/2138832682603905219",
+                               "source":  "Yahoo!リアルタイム検索",
+                               "time_label":  "12:00",
+                               "id_time_jst":  "2027-01-01T12:00:23+09:00",
+                               "text_preview":  "【#新春にじさんじ2027 キャンペーン開催！】 にじストア にて「新春にじさんじ2027」キャンペーンがスタート🎍✨ 各種グッズ…"
+                           },
+                           {
+                               "id":  "2138817491027755499",
+                               "url":  "https://x.com/Sara_Hoshikawa/status/2138817491027755499",
+                               "source":  "Yahoo!リアルタイム検索",
+                               "time_label":  "11:00",
+                               "id_time_jst":  "2027-01-01T11:00:01+09:00",
+                               "text_preview":  "🌟今日12:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• 進撃の巨人３Attack on Titan3✨ 2027年は進撃スター…"
+                           },
+                           {
+                               "id":  "2138803695823540413",
+                               "url":  "https://x.com/nijisanji_app/status/2138803695823540413",
+                               "source":  "Yahoo!リアルタイム検索",
+                               "time_label":  "10:05",
+                               "id_time_jst":  "2027-01-01T10:05:12+09:00",
+                               "text_preview":  "【#新春にじさんじ2027 年賀状紹介！】 本日1/1(金・祝)12:00より開催の「新春にじさんじ2027」では、 本日10:0…"
+                           },
+                           {
+                               "id":  "2138802557703397665",
+                               "url":  "https://x.com/nijisanji_app/status/2138802557703397665",
+                               "source":  "Yahoo!リアルタイム検索",
+                               "time_label":  "10:00",
+                               "id_time_jst":  "2027-01-01T10:00:41+09:00",
+                               "text_preview":  "🎍新年あけましておめでとうございます🎍 2027年も、にじさんじ\u0026NIJISANJI EN(@NIJISANJI_World)をよ…"
+                           },
                            {
                                "id":  "2138669751983649028",
                                "url":  "https://x.com/Sara_Hoshikawa/status/2138669751983649028",
@@ -337,70 +401,6 @@
                                "time_label":  "12月30日 19:01",
                                "id_time_jst":  "2026-12-30T19:01:23+09:00",
                                "text_preview":  "【#にじストア ボイスアプリ配信中🎧】 ボイスは「にじストアボイスアプリ」でも再生できます。 ぜひアプリをダウンロードして聴いてみ…"
-                           },
-                           {
-                               "id":  "2138213754726920395",
-                               "url":  "https://x.com/nijisanji_app/status/2138213754726920395",
-                               "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12月30日 19:00",
-                               "id_time_jst":  "2026-12-30T19:00:59+09:00",
-                               "text_preview":  "【NIJISANJI EN Official Storeでも販売中！】 #にじさんじウィンターデート2026ボイス▼ nijisa…"
-                           },
-                           {
-                               "id":  "2138213616210129091",
-                               "url":  "https://x.com/nijisanji_app/status/2138213616210129091",
-                               "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12月30日 19:00",
-                               "id_time_jst":  "2026-12-30T19:00:26+09:00",
-                               "text_preview":  "【📢#にじさんじウィンターデート2026ボイス ＆ #にじさんじちょっかいボイス 販売期間のお知らせ】 にじさんじオフィシャルスト…"
-                           },
-                           {
-                               "id":  "2138198753559675316",
-                               "url":  "https://x.com/nijisanji_app/status/2138198753559675316",
-                               "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12月30日 18:01",
-                               "id_time_jst":  "2026-12-30T18:01:23+09:00",
-                               "text_preview":  "✧˙⁎⋆┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ にじさんじ Girls Idol Festival 〜虹をつないで、未来を見つけて〜 配…"
-                           },
-                           {
-                               "id":  "2138183607097405622",
-                               "url":  "https://x.com/nijisanji_app/status/2138183607097405622",
-                               "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12月30日 17:01",
-                               "id_time_jst":  "2026-12-30T17:01:12+09:00",
-                               "text_preview":  "【#にじさんじ麻雀杯2027 抽選会 本日19時から！】 1月9日(土)、10日(日)、11日(月・祝)開催の 『新春！にじさんじ…"
-                           },
-                           {
-                               "id":  "2138122910950703499",
-                               "url":  "https://x.com/Sara_Hoshikawa/status/2138122910950703499",
-                               "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12月30日 13:00",
-                               "id_time_jst":  "2026-12-30T13:00:01+09:00",
-                               "text_preview":  "🌟今日16:00 ⸝⸝ ⭑ •┈┈┈┈⋆⋅☆⋅⋆┈┈┈┈• 今日からああああああああああ❗ 進撃の巨人３Attack on Tit…"
-                           },
-                           {
-                               "id":  "2138115421907935629",
-                               "url":  "https://x.com/nijisanji_app/status/2138115421907935629",
-                               "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12月30日 12:30",
-                               "id_time_jst":  "2026-12-30T12:30:15+09:00",
-                               "text_preview":  "≪≪≪≪≪≪≪≪≪≪ #にじさんじ学院24時 昨年の完全版を21時から公開🏫 ≫≫≫≫≫≫≫≫≫≫ 大晦日の本番直前👀 昨年の『に…"
-                           },
-                           {
-                               "id":  "2138110623020130507",
-                               "url":  "https://x.com/nijisanji_app/status/2138110623020130507",
-                               "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12月30日 12:11",
-                               "id_time_jst":  "2026-12-30T12:11:11+09:00",
-                               "text_preview":  "【#新春にじさんじ2027 キャンペーン情報！】 1/1(金・祝)12:00より にじストア にて開催する「新春にじさんじ2027…"
-                           },
-                           {
-                               "id":  "2138110325040037942",
-                               "url":  "https://x.com/nijisanji_app/status/2138110325040037942",
-                               "source":  "Yahoo!リアルタイム検索",
-                               "time_label":  "12月30日 12:10",
-                               "id_time_jst":  "2026-12-30T12:10:00+09:00",
-                               "text_preview":  "【#新春にじさんじ2027 CM動画公開！】 新春にじさんじ2027キャンペーンは、1/1(金・祝)12:00より開催🎍 「#舞元…"
                            }
                        ],
     "fallback_note":  "Public search results, incomplete; previews only. ID times are estimates. Verify the original post.",
